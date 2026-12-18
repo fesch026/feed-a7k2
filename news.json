@@ -1,9 +1,1159 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-18T11:20:21Z",
+ "generatedAt": "2026-12-18T19:46:02Z",
  "attribution": "Meldungen: NewsData.io. Rechte an Inhalten liegen bei den jeweiligen Medien; Links fuehren zum Original.",
  "count": 400,
  "items": [
+  {
+   "id": "09f0fa0bca71cc7664923b6654e4307a",
+   "title": "Cadence Design Systems executive sells $614,120 in company stock",
+   "source": "Investing Us",
+   "link": "https://www.investing.com/news/insider-trading-news/cadence-design-systems-executive-sells-614120-in-company-stock-93CH-5094415",
+   "published": "2026-12-18T07:46:00Z",
+   "country": "united states of america",
+   "category": "top",
+   "language": "english"
+  },
+  {
+   "id": "5b02ec85dd64fe02f01d4a5c97d42013",
+   "title": "Australian grocery chain to keep online shopping down until 2027",
+   "source": "Nwaonline",
+   "link": "https://www.nwaonline.com/news/2026/dec/18/australian-grocery-chain-to-keep-online-shopping/",
+   "published": "2026-12-18T07:46:00Z",
+   "country": "united states of america",
+   "category": "top",
+   "language": "english"
+  },
+  {
+   "id": "e9e03b640daf0c25d1f1b56bf11d5822",
+   "title": "4 News Now Nightside - December 17, 2026",
+   "source": "Fox 28 Spokane",
+   "link": "https://www.kxly.com/video/4-news-now-nightside---december-17-2026/video_9695ecbf-796d-59c4-99bc-0b904b35781b.html",
+   "published": "2026-12-18T07:46:00Z",
+   "country": "united states of america",
+   "category": "politics",
+   "language": "english"
+  },
+  {
+   "id": "4e4d316166f0446fb81bafa0c5a0c8be",
+   "title": "Jersey Water records increase in profits",
+   "source": "Jersey Evening Post",
+   "link": "https://jerseyeveningpost.com/news/2026/12/18/jersey-water-records-increase-in-profits/",
+   "published": "2026-12-18T07:46:00Z",
+   "country": "jersey",
+   "category": "top",
+   "language": "english"
+  },
+  {
+   "id": "f5002c19ca82da1de4e1205678779d7e",
+   "title": "«La France Insoumise a décidé de ne même pas respecter l'esprit de Noël», regrette Jérémie Patrier-Leitus",
+   "source": "Europe1",
+   "link": "https://www.europe1.fr/politique/la-france-insoumise-a-decide-de-ne-meme-pas-respecter-lesprit-de-noel-regrette-jeremie-patrier-leitus-1260827",
+   "published": "2026-12-18T07:46:00Z",
+   "country": "france",
+   "category": "politics",
+   "language": "french"
+  },
+  {
+   "id": "70d9d789de7e4be0d3f08b13b20dd810",
+   "title": "HF Sinclair officer sells $86,101 in company stock",
+   "source": "Investing Us",
+   "link": "https://www.investing.com/news/insider-trading-news/hf-sinclair-officer-sells-86101-in-company-stock-93CH-5094414",
+   "published": "2026-12-18T07:45:55Z",
+   "country": "united states of america",
+   "category": "top",
+   "language": "english"
+  },
+  {
+   "id": "6798b63ad4d72252b42e06fc1695b276",
+   "title": "Australia’s ASIC Charges Two Directors Over Market Manipulation, Maximum 15 Years",
+   "source": "Leap Rate",
+   "link": "https://www.leaprate.com/regulation/australias-asic-charges-two-directors-over-market-manipulation-maximum-15-years/",
+   "published": "2026-12-18T07:45:55Z",
+   "country": "united kingdom",
+   "category": "business",
+   "language": "english"
+  },
+  {
+   "id": "86a402421cdcfcea4c20aacf235f295b",
+   "title": "Baugenehmigungen für Wohnungen in Deutschland ziehen wieder an",
+   "source": "Cash",
+   "link": "https://www.cash.ch/news/baugenehmigungen-fur-wohnungen-in-deutschland-ziehen-wieder-an-993856",
+   "published": "2026-12-18T07:45:54Z",
+   "country": "switzerland",
+   "category": "top",
+   "language": "german"
+  },
+  {
+   "id": "8a75de92880690a290f48ccec003f25e",
+   "title": "South Korea approves $7.6 billion for Texas power plant, Reuters reports",
+   "source": "Digg",
+   "link": "https://digg.com/world-business/7ftl3jyq",
+   "published": "2026-12-18T07:45:54Z",
+   "country": "united states of america",
+   "category": "top",
+   "language": "english"
+  },
+  {
+   "id": "d68809994e585326dece17f4b3773ba7",
+   "title": "Edzell home begins posting daily care updates online",
+   "source": "Angus World",
+   "link": "https://www.anguscountyworld.co.uk/news/people/edzell-home-begins-posting-daily-care-updates-online-9514313",
+   "published": "2026-12-18T07:45:49Z",
+   "country": "united kingdom",
+   "category": "lifestyle",
+   "language": "english"
+  },
+  {
+   "id": "e50d6fb30424c0258c19d9b85da5aa39",
+   "title": "Moderna: Neue Krebsdaten zünden den nächsten Kurssprung – wie weit trägt die Rally des Leader-Stocks?",
+   "source": "Finanzen",
+   "link": "https://www.finanzen.net/nachricht/zertifikate/moderna-neue-daten-moderna-neue-krebsdaten-zuenden-den-naechsten-kurssprung-wie-weit-traegt-die-rally-des-leader-stocks-00-16123175",
+   "published": "2026-12-18T07:45:45Z",
+   "country": "germany",
+   "category": "business",
+   "language": "german"
+  },
+  {
+   "id": "bc7db25427c6d2813499b18caa86a7eb",
+   "title": "Injective (INJ) Price Prediction: $4.77 tests pivot support as Binance futures stay cautious",
+   "source": "Blockchain News",
+   "link": "https://blockchain.news/news/20261218-price-prediction-inj-477-tests-pivot-support-as-binance",
+   "published": "2026-12-18T07:45:40Z",
+   "country": "singapore",
+   "category": "top",
+   "language": "english"
+  },
+  {
+   "id": "8c9abf453eb0c478514a833b9d35cfa5",
+   "title": "Aktien Schweiz Vorbörse: SMI zum Wochenschluss freundlich erwartet",
+   "source": "Finanzen.ch",
+   "link": "https://www.finanzen.ch/nachrichten/aktien/aktien-schweiz-vorboerse-smi-zum-wochenschluss-freundlich-erwartet-1036846696",
+   "published": "2026-12-18T07:45:31Z",
+   "country": "switzerland",
+   "category": "top",
+   "language": "german"
+  },
+  {
+   "id": "b4cdde9e4f69701e9adbaffa3800b107",
+   "title": "Late Night Blasts Trump’s ‘Donny De-Veto’ on Releasing More Epstein Files - The New York Times",
+   "source": "Google News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWFI2cHdiQWxmal9vakZMRWc4SktUOUtrTUVVVU5TRktBVlotY0hUemhCblFOQUJta1dIMER5UWs1UzZQcFI0QWZabzJaaHF1X0M0R1N2QmVTY0ZnMWN0RVAyTTRERERYbm55SHVGdm1NQnc2OFVHeDJfdHNDZ3Z6TmJ5NkJmbTVUMmJMLURONA?oc=5",
+   "published": "2026-12-18T07:45:26Z",
+   "country": "united states of america",
+   "category": "politics",
+   "language": "english"
+  },
+  {
+   "id": "9424db9a85fbd9b3044ae769e2bc3964",
+   "title": "Surgeon C. Robert Pettit, MD, Takes Readers Inside 1970 San Francisco’s Trauma Ward in the Medical Thriller The Long White Coat: Death Can Wait",
+   "source": "Pr Sync",
+   "link": "http://prsync.com/c-robert-pettit-md---the-long-white-coat/surgeon-c-robert-pettit-md-takes-readers-inside--san-franciscos-trauma-ward-in-the-medical-thriller-the-long-white-coat-death-ca-5214867/",
+   "published": "2026-12-18T07:45:21Z",
+   "country": "united states of america",
+   "category": "business",
+   "language": "english"
+  },
+  {
+   "id": "66778bdf6eb073e627b1f107602a7be3",
+   "title": "Asia Set to Drive Coal Consumption to Record High in 2027",
+   "source": "Tradelink Publications",
+   "link": "https://mqworld.com/asia-set-to-drive-coal-consumption-to-record-high-in-2027/",
+   "published": "2026-12-18T07:45:16Z",
+   "country": "united states of america",
+   "category": "top",
+   "language": "english"
+  },
+  {
+   "id": "364df388a19bccb5f83768e1135a336a",
+   "title": "Gnade uns Gott, wenn die AfD bestimmt, wer „richtig beschaffen“ ist [premium]",
+   "source": "Die Presse",
+   "link": "https://www.diepresse.com/41560391/gnade-uns-gott-wenn-die-afd-bestimmt-wer-richtig-beschaffen-ist",
+   "published": "2026-12-18T07:45:15Z",
+   "country": "austria",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "b2bb430b47703409bec3128ebb86d274",
+   "title": "Aktien Schweiz Vorbörse: SMI zum Wochenschluss freundlich erwartet",
+   "source": "Cash",
+   "link": "https://www.cash.ch/news/aktien-schweiz-vorborse-smi-zum-wochenschluss-freundlich-erwartet-993855",
+   "published": "2026-12-18T07:45:15Z",
+   "country": "switzerland",
+   "category": "top",
+   "language": "german"
+  },
+  {
+   "id": "2de859aad7b5bbce0fb87cc375b0a5db",
+   "title": "Votre argent : Faire ses courses de Noël début décembre permet-il de payer moins cher ?",
+   "source": "Tf1 Info",
+   "link": "https://www.tf1info.fr/conso/videos/video-votre-argent-faire-ses-courses-de-noel-debut-decembre-permet-il-de-payer-moins-cher-32042-2483372.html",
+   "published": "2026-12-18T07:45:12Z",
+   "country": "france",
+   "category": "lifestyle",
+   "language": "french"
+  },
+  {
+   "id": "fe29556b242ce62b71117a0e66540c53",
+   "title": "Santacruz Silver Aktie: Mit Silber sprang sie 11 % hoch!",
+   "source": "Borse Express",
+   "link": "https://www.boerse-express.com/news/articles/santacruz-silver-aktie-mit-silber-sprang-sie-11-hoch-972831",
+   "published": "2026-12-18T07:45:09Z",
+   "country": "austria",
+   "category": "top",
+   "language": "german"
+  },
+  {
+   "id": "2db40231975d1d3d92310d1a3b67578f",
+   "title": "Six pipeline CEOs urge FERC to overhaul oil pipeline rules",
+   "source": "The Black Chronicle",
+   "link": "https://blackchronicle.com/national/six-pipeline-ceos-urge-ferc-to-overhaul-oil-pipeline-rules/",
+   "published": "2026-12-18T07:45:09Z",
+   "country": "united states of america",
+   "category": "top",
+   "language": "english"
+  },
+  {
+   "id": "ca48e0c7ddc278e6a5b3317269583682",
+   "title": "Le Parlement wallon adopte la réforme des APE au terme d’une nuit houleuse",
+   "source": "Lecho",
+   "link": "https://www.lecho.be/dossiers/gouvernement-wallon/le-parlement-wallon-adopte-la-reforme-des-ape-au-terme-d-une-nuit-houleuse/10709949.html",
+   "published": "2026-12-18T07:45:04Z",
+   "country": "france",
+   "category": "politics",
+   "language": "french"
+  },
+  {
+   "id": "9bfa2f438c0a0e5bcbbf4417db073e13",
+   "title": "Tesla and SpaceX Aren't Merging. What Does That Mean for Investors?",
+   "source": "Fool",
+   "link": "https://www.fool.com/investing/2026/12/18/tesla-and-spacex-aren-t-merging-what-does-that-mean-for-investors/",
+   "published": "2026-12-18T07:45:02Z",
+   "country": "united states of america",
+   "category": "business",
+   "language": "english"
+  },
+  {
+   "id": "83b4c394981bef2bf5080dea775e1b34",
+   "title": "Prediction: The Next Phase of the AI Boom Will Produce a New Set of Winners. Here's What I'd Buy Now.",
+   "source": "Fool",
+   "link": "https://www.fool.com/investing/2026/12/18/prediction-next-phase-ai-boom-will-produce-new-set-winners-what-id-buy-now/",
+   "published": "2026-12-18T07:45:02Z",
+   "country": "united states of america",
+   "category": "business",
+   "language": "english"
+  },
+  {
+   "id": "202fe470857c0015813228c1f5f7fcb6",
+   "title": "Devisen: Eurokurs weiter etwas erholt",
+   "source": "Investing - Ihr",
+   "link": "https://de.investing.com/news/forex-news/devisen-eurokurs-weiter-etwas-erholt-3817284",
+   "published": "2026-12-18T07:45:01Z",
+   "country": "germany",
+   "category": "business",
+   "language": "german"
+  },
+  {
+   "id": "7d0fcfb942468544f0adb0bc442c3e66",
+   "title": "Strafbefehl erlassen: Geldstrafe für Restaurantchef wegen Schwarzarbeit",
+   "source": "Stuttgarter Zeitung",
+   "link": "https://www.stuttgarter-zeitung.de/lokales/baden-wuerttemberg/strafbefehl-erlassen-geldstrafe-fuer-restaurantchef-wegen-schwarzarbeit-79872255.html",
+   "published": "2026-12-18T07:45:00Z",
+   "country": "germany",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "a6694a7fcff88d5d6e6fe10cc89f0a6b",
+   "title": "Strafbefehl erlassen: Geldstrafe für Restaurantchef wegen Schwarzarbeit",
+   "source": "Stuttgarter Nachrichten",
+   "link": "https://www.stuttgarter-nachrichten.de/baden-wuerttemberg/strafbefehl-erlassen-geldstrafe-fuer-restaurantchef-wegen-schwarzarbeit-79872255.html",
+   "published": "2026-12-18T07:45:00Z",
+   "country": "germany",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "9aa9c240b9abb95d35a33e5f30838257",
+   "title": "Kongress überstimmt Trump-Veto: Epstein-Gesetz kann in Kraft treten",
+   "source": "Taz",
+   "link": "https://taz.de/Kongress-ueberstimmt-Trump-Veto/!6239644/",
+   "published": "2026-12-18T07:45:00Z",
+   "country": "germany",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "f20ac1741d284cf003d4690fbe093e94",
+   "title": "Kompatscher kritisiert Transitpolitik",
+   "source": "Orf",
+   "link": "https://tirol.orf.at/stories/3384216/",
+   "published": "2026-12-18T07:45:00Z",
+   "country": "austria",
+   "category": "top",
+   "language": "german"
+  },
+  {
+   "id": "f3d4a943f4ef5ce05045374e6a0a0fa4",
+   "title": "Blue Star invests in German browser developer Freedom",
+   "source": "Yahoo! News",
+   "link": "https://uk.finance.yahoo.com/news/blue-star-invests-german-browser-074500395.html",
+   "published": "2026-12-18T07:45:00Z",
+   "country": "united kingdom",
+   "category": "business",
+   "language": "english"
+  },
+  {
+   "id": "74d153f831aed1c1c7457dc89fb5c983",
+   "title": "France-Les prix à la production accélèrent à +2,6% sur un mois en novembre",
+   "source": "Boursorama",
+   "link": "https://www.boursorama.com/actualite-economique/actualites/france-les-prix-a-la-production-accelerent-a-2-6-sur-un-mois-en-novembre-9b074c9e9d56f3e5feec2f0052617135",
+   "published": "2026-12-18T07:45:00Z",
+   "country": "france",
+   "category": "business",
+   "language": "french"
+  },
+  {
+   "id": "e9561bd019e3624399f2fcb800d37cdb",
+   "title": "« Notre vision veut faire de ce lieu le poumon vert de Brignoles » : les élus d’opposition inquiets en vue de l’aménagement du quartier de la gare",
+   "source": "Nice-matin",
+   "link": "https://www.nicematin.com/societe/politique/notre-vision-veut-faire-de-ce-lieu-le-poumon-vert-de-brignoles-les-elus-d-opposition-inquiets-en-vue-de-l-amenagement-du-quartier-de-la-gare-10777153",
+   "published": "2026-12-18T07:45:00Z",
+   "country": "france",
+   "category": "politics",
+   "language": "french"
+  },
+  {
+   "id": "182e2ea58df35bd90867c9bd43436539",
+   "title": "Grand Theft Auto VI launch helps British retail sales beat forecasts, despite soft consumer confidence – business live",
+   "source": "The Guardian",
+   "link": "https://www.theguardian.com/business/live/2026/dec/18/retail-sales-grand-theft-auto-vi-soft-consumer-confidence-economy-stock-market-latest-news-updates",
+   "published": "2026-12-18T07:44:56Z",
+   "country": "canada",
+   "category": "business",
+   "language": "english"
+  },
+  {
+   "id": "6f4ff6e6a6019b512c3e838233253032",
+   "title": "Eiffage : accord pour racheter le néerlandais Baas Verkley",
+   "source": "Le Revenu",
+   "link": "https://www.lerevenu.com/reussir-bourse/coeur-operations/pays-bas-eiffage-va-reprendre-la-majorite-de-baas-verkley-cedee-par-gimv-89dec128",
+   "published": "2026-12-18T07:44:44Z",
+   "country": "france",
+   "category": "top",
+   "language": "french"
+  },
+  {
+   "id": "aaf2b1ac57ec05eda538058863ac16c1",
+   "title": "Rente ab Juli 2027: Das Plus bei 1.000, 1.500 und 2.000 Euro",
+   "source": "Kununu News",
+   "link": "https://news.kununu.com/rente-ab-juli-2027-das-plus-bei-1-000-1-500-und-2-000-euro/",
+   "published": "2026-12-18T07:44:43Z",
+   "country": "austria",
+   "category": "top",
+   "language": "german"
+  },
+  {
+   "id": "22c5293e93c0cf6b5f2161ac5384e5a1",
+   "title": "Alte Bauernregel: Heute kommt die Winter-Wende",
+   "source": "Oe24",
+   "link": "https://www.oe24.at/a/alte-bauernregel-heute-kommt-die-winter-wende-900142898",
+   "published": "2026-12-18T07:44:36Z",
+   "country": "austria",
+   "category": "business",
+   "language": "german"
+  },
+  {
+   "id": "7a7d73962920a8f44433c10b2c5962f2",
+   "title": "Micron Technology: Aktie fällt trotz Umsatzprognose",
+   "source": "Finanz Und Wirtschaft",
+   "link": "https://www.fuw.ch/micron-technology-aktie-faellt-trotz-umsatzprognose-403361120586",
+   "published": "2026-12-18T07:44:24Z",
+   "country": "switzerland",
+   "category": "top",
+   "language": "german"
+  },
+  {
+   "id": "f4fefd679d93160f8cd4e044a4a89127",
+   "title": "170 postes supprimés, programmes sacrifiés, recettes publicitaires en baisse : la nouvelle diète de France Télévisions",
+   "source": "Le Point",
+   "link": "https://www.lepoint.fr/economie/170-postes-supprimes-programmes-sacrifies-recettes-publicitaires-en-baisse-la-nouvelle-diete-de-E4R7JXXFPNAKDFZBQH6Q76HOTY/",
+   "published": "2026-12-18T07:44:22Z",
+   "country": "france",
+   "category": "business",
+   "language": "french"
+  },
+  {
+   "id": "1d007761eabf4840cf80b7470d1d409b",
+   "title": "Justin Biebers 49ers-Unterstützung im SoFi Stadium bringt Keenan Allen dazu, „Peaches“ zu singen",
+   "source": "Loma News",
+   "link": "https://lomazoma.com/justin-biebers-49ers-unterstuetzung-im-sofi-stadium-bringt-keenan-allen-dazu-peaches-zu-singen/",
+   "published": "2026-12-18T07:44:21Z",
+   "country": "germany",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "b64d2bd60a9237c00279cc93ad03c045",
+   "title": "TotalEnergies And Partners Approve $14bn Papua LNG Project",
+   "source": "Arise News",
+   "link": "https://www.arise.tv/totalenergies-and-partners-approve-14bn-papua-lng-project/",
+   "published": "2026-12-18T07:44:20Z",
+   "country": "united kingdom",
+   "category": "business",
+   "language": "english"
+  },
+  {
+   "id": "fa1a3a5b261b9c23be7a84a78980e955",
+   "title": "Milliardenstrafe gegen TikTok wegen Suchtrisiko",
+   "source": "Puls 24",
+   "link": "https://news.joyn.at/themen/panorama/milliardenstrafe-gegen-tiktok-wegen-suchtrisiko-233886",
+   "published": "2026-12-18T07:44:16Z",
+   "country": "austria",
+   "category": "top",
+   "language": "german"
+  },
+  {
+   "id": "17b0487110cbe5742d1ab3df8a7bd70a",
+   "title": "RJ McLeod bags £350m Western Isles power link job",
+   "source": "Construction Enquirer",
+   "link": "https://www.constructionenquirer.com/2026/12/18/rj-mcleod-bags-350m-western-isles-power-link-job/",
+   "published": "2026-12-18T07:44:10Z",
+   "country": "united kingdom",
+   "category": "business",
+   "language": "english"
+  },
+  {
+   "id": "ecc742d631f6b986a6f18cfcf40cfc0e",
+   "title": "\"C'est honteux\": le père de Luka, Alsacien de 21 ans disparu en Allemagne, tacle le manque de \"soutien de la police\" outre-Rhin",
+   "source": "Bfm Tv",
+   "link": "https://www.bfmtv.com/alsace/faits-divers/c-est-honteux-le-pere-de-luka-alsacien-de-21-ans-disparu-en-allemagne-tacle-le-manque-de-soutien-de-la-police-outre-rhin_AV-202612180251.html",
+   "published": "2026-12-18T07:44:07Z",
+   "country": "france",
+   "category": "politics",
+   "language": "french"
+  },
+  {
+   "id": "220de1aa63105b412ab97c9a1feced0e",
+   "title": "US-Immobilienmarkt in der Krise: Wie lange hält die Wirtschaft noch durch?",
+   "source": "Investing - Ihr",
+   "link": "https://de.investing.com/analysis/usimmobilienmarkt-in-der-krise-wie-lange-halt-die-wirtschaft-noch-durch-200516293",
+   "published": "2026-12-18T07:44:00Z",
+   "country": "germany",
+   "category": "business",
+   "language": "german"
+  },
+  {
+   "id": "e2dc90236a08eae737b5bd5c239f53af",
+   "title": "Baugenehmigungen für Wohnungen ziehen wieder an",
+   "source": "Recklinghäuser Zeitung",
+   "link": "https://www.recklinghaeuser-zeitung.de/dpa-infoline-zvr/baugenehmigungen-fuer-wohnungen-ziehen-wieder-an-w1288698-6001483277/",
+   "published": "2026-12-18T07:44:00Z",
+   "country": "germany",
+   "category": "top",
+   "language": "german"
+  },
+  {
+   "id": "adffaf733da7cae1c7ca6a0c5a7df849",
+   "title": "Australien verkauft Gold: Was das über die Goldnachfrage der Zentralbanken verrät",
+   "source": "Investing - Ihr",
+   "link": "https://de.investing.com/analysis/australien-verkauft-gold-was-das-uber-die-goldnachfrage-der-zentralbanken-verrat-200516344",
+   "published": "2026-12-18T07:44:00Z",
+   "country": "germany",
+   "category": "business",
+   "language": "german"
+  },
+  {
+   "id": "70cbb546fca195f67ce7315d2b48dca7",
+   "title": "Goldpreis erneut unter Druck: US-Kongress blockiert Billionen-Verteidigungsetat",
+   "source": "Investing - Ihr",
+   "link": "https://de.investing.com/analysis/goldpreis-erneut-unter-druck-uskongress-blockiert-billionenverteidigungsetat-200516388",
+   "published": "2026-12-18T07:44:00Z",
+   "country": "germany",
+   "category": "business",
+   "language": "german"
+  },
+  {
+   "id": "34af093d4afb9dbb28008b0a714d5dca",
+   "title": "Baugenehmigungen für Wohnungen ziehen wieder an",
+   "source": "Hellweger Anzeiger",
+   "link": "https://www.hellwegeranzeiger.de/dpa-infoline-zvr/baugenehmigungen-fuer-wohnungen-ziehen-wieder-an-w1288698-1001848459/",
+   "published": "2026-12-18T07:44:00Z",
+   "country": "germany",
+   "category": "top",
+   "language": "german"
+  },
+  {
+   "id": "199e5b2eb32c22f680ec4496229aeba9",
+   "title": "Baugenehmigungen für Wohnungen ziehen wieder an",
+   "source": "Bbv-net De",
+   "link": "https://www.bbv-net.de/dpa-infoline-zvr/baugenehmigungen-fuer-wohnungen-ziehen-wieder-an-w1288698-6000683634/",
+   "published": "2026-12-18T07:44:00Z",
+   "country": "germany",
+   "category": "top",
+   "language": "german"
+  },
+  {
+   "id": "31785b7d327d1d82797b85ee613b4759",
+   "title": "Families, staff oppose SFUSD's plan to replace Paul Revere with Mandarin immersion campus",
+   "source": "Headtopics",
+   "link": "https://us.headtopics.com/news/families-staff-oppose-sfusd-s-plan-to-replace-paul-revere-90848144",
+   "published": "2026-12-18T07:44:00Z",
+   "country": "united states of america",
+   "category": "politics",
+   "language": "english"
+  },
+  {
+   "id": "9cd45e476c9210f5adf1ae9a10480cc9",
+   "title": "What does it take to run a 6,880ha arable farming business?",
+   "source": "Farmers Guardian",
+   "link": "https://www.farmersguardian.com/news/4540557/run-880ha-arable-farming-business",
+   "published": "2026-12-18T07:44:00Z",
+   "country": "united kingdom",
+   "category": "business",
+   "language": "english"
+  },
+  {
+   "id": "c1aa0f77d6838d6c04d0fe007ccd1073",
+   "title": "North Belfast tower block demolition one step closer with regeneration plans for area",
+   "source": "Belfastlive",
+   "link": "https://www.belfastlive.co.uk/news/belfast-news/north-belfast-tower-block-demolition-35071426",
+   "published": "2026-12-18T07:43:50Z",
+   "country": "united kingdom",
+   "category": "crime",
+   "language": "english"
+  },
+  {
+   "id": "315c1fa2300c96a51ec1293c6bdecd7e",
+   "title": "REPORTAGE. \"Toulouse, c'est bien mieux que Lyon !\" Les Toulousains réagissent à l'arrivée de leur cité sur le podium des villes les plus peuplées de France",
+   "source": "Ladepeche",
+   "link": "https://www.ladepeche.fr/2026/12/18/reportage-toulouse-cest-bien-mieux-que-lyon-les-toulousains-reagissent-a-larrivee-de-leur-cite-sur-le-podium-des-villes-les-plus-peuplees-de-france-13708644.php",
+   "published": "2026-12-18T07:43:50Z",
+   "country": "france",
+   "category": "top",
+   "language": "french"
+  },
+  {
+   "id": "c6dc91fab278b8e79365fa6adfc958c4",
+   "title": "LI Mom, 6-Week-Old Baby Sought After Arrest Warrant Issued: Police",
+   "source": "Patch",
+   "link": "https://patch.com/new-york/brentwood-central-islip/li-mom-6-week-old-baby-sought-after-arrest-warrant-issued-police",
+   "published": "2026-12-18T07:43:35Z",
+   "country": "united states of america",
+   "category": "politics",
+   "language": "english"
+  },
+  {
+   "id": "2e2ecc050a7538e5dcb1ed1154148118",
+   "title": "Reminder Einladung PK - Aktuelle Patientenumfrage: Was Wiener*innen wollen und was die Politik tun muss",
+   "source": "Ots",
+   "link": "https://www.ots.at/presseaussendung/OTS_20261218_OTS0016/reminder-einladung-pk-aktuelle-patientenumfrage-was-wienerinnen-wollen-und-was-die-politik-tun-muss",
+   "published": "2026-12-18T07:43:33Z",
+   "country": "austria",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "897748afc6c71ad703030e86fcd4e812",
+   "title": "New research reveals what young people need to thrive in Bolsover",
+   "source": "Derbyshire Times",
+   "link": "https://www.derbyshiretimes.co.uk/your-world/new-research-reveals-what-young-people-need-to-thrive-in-bolsover-9514308",
+   "published": "2026-12-18T07:43:28Z",
+   "country": "united kingdom",
+   "category": "top",
+   "language": "english"
+  },
+  {
+   "id": "756a26e6ee638ea67e07c278b9d340ca",
+   "title": "I was drugged & raped in my own home & thought I’d die in horror assault…here’s why I met attacker at a bar years later",
+   "source": "The Sun",
+   "link": "https://www.thesun.co.uk/news/41409680/drugged-raped-attacker-hotel-bar/",
+   "published": "2026-12-18T07:43:28Z",
+   "country": "united kingdom",
+   "category": "politics",
+   "language": "english"
+  },
+  {
+   "id": "ab718b577fc22946b04898046461d9b2",
+   "title": "Maier nimmt gelben Helm ab: Raiffeisen-Partnerschaft mit „Herminator“ endet",
+   "source": "Tiroler Tageszeitung",
+   "link": "https://www.tt.com/artikel/30949410/maier-nimmt-gelben-helm-ab-raiffeisen-partnerschaft-mit-herminator-endet",
+   "published": "2026-12-18T07:43:20Z",
+   "country": "austria",
+   "category": "business",
+   "language": "german"
+  },
+  {
+   "id": "64797c7fd269480c3bfcfe7de5201c84",
+   "title": "Micron Technology Outperform",
+   "source": "Finanzen",
+   "link": "https://www.finanzen.at/analyse/micron-technology-outperform-1125582",
+   "published": "2026-12-18T07:43:20Z",
+   "country": "austria",
+   "category": "top",
+   "language": "german"
+  },
+  {
+   "id": "127d453f6303791b27ff853292b2b8e5",
+   "title": "Micron Technology Outperform",
+   "source": "Finanzen.ch",
+   "link": "https://www.finanzen.ch/analyse/micron-technology-outperform-1125582",
+   "published": "2026-12-18T07:43:20Z",
+   "country": "switzerland",
+   "category": "business",
+   "language": "german"
+  },
+  {
+   "id": "37cfd064c3ecdc9ba19d41763843aa76",
+   "title": "Major Legal Battle Kicks Off After Congress Overrides Trump’s Epstein Files Veto",
+   "source": "The Daily Wire",
+   "link": "https://www.dailywire.com/news/major-legal-battle-kicks-off-after-congress-overrides-trumps-epstein-files-veto",
+   "published": "2026-12-18T07:43:15Z",
+   "country": "united states of america",
+   "category": "politics",
+   "language": "english"
+  },
+  {
+   "id": "7f437b54f8984fdb8ef15a86af5df68e",
+   "title": "Bank of Japan erhöht Zinsen",
+   "source": "Finanz Und Wirtschaft",
+   "link": "https://www.fuw.ch/bank-of-japan-erhoeht-zinsen-770092233246",
+   "published": "2026-12-18T07:43:02Z",
+   "country": "switzerland",
+   "category": "top",
+   "language": "german"
+  },
+  {
+   "id": "eedc2ab2b437a408a53b4e9d5764e4e2",
+   "title": "Argent oublié : 1,2 milliard d'euros rendus en dix ans … et la chasse continue",
+   "source": "Boursorama",
+   "link": "https://www.boursorama.com/epargne/actualites/argent-oublie-1-2-milliard-d-euros-rendus-en-dix-ans-et-la-chasse-continue-dde041762ae2b89ac0955abea71dbfd2",
+   "published": "2026-12-18T07:42:54Z",
+   "country": "france",
+   "category": "business",
+   "language": "french"
+  },
+  {
+   "id": "91f7896a0c7e951e94d72022f6888304",
+   "title": "Parent and child parking bays in major parking rules shake-up starting this week",
+   "source": "Witney Gazette",
+   "link": "https://www.witneygazette.co.uk/news/national/uk-today/26828522.parent-child-parking-bays-major-parking-rule-shake-up/",
+   "published": "2026-12-18T07:42:52Z",
+   "country": "united kingdom",
+   "category": "politics",
+   "language": "english"
+  },
+  {
+   "id": "c98aa7da978bffffb785233cfb9e9947",
+   "title": "Parent and child parking bays in major parking rules shake-up starting this week",
+   "source": "The Worcester News",
+   "link": "https://www.worcesternews.co.uk/news/national/uk-today/26828522.parent-child-parking-bays-major-parking-rule-shake-up/",
+   "published": "2026-12-18T07:42:52Z",
+   "country": "united kingdom",
+   "category": "politics",
+   "language": "english"
+  },
+  {
+   "id": "da651be177f5234cdb5f1721380d3edb",
+   "title": "Parent and child parking bays in major parking rules shake-up starting this week",
+   "source": "Warringtonguardian Co Uk",
+   "link": "https://www.warringtonguardian.co.uk/news/national/uk-today/26828522.parent-child-parking-bays-major-parking-rule-shake-up/",
+   "published": "2026-12-18T07:42:52Z",
+   "country": "united kingdom",
+   "category": "politics",
+   "language": "english"
+  },
+  {
+   "id": "c21657afeacb4082d5e12fb6abb8e93d",
+   "title": "Parent and child parking bays in major parking rules shake-up starting this week",
+   "source": "Wandsworth Times",
+   "link": "https://www.wandsworthguardian.co.uk/news/national/uk-today/26828522.parent-child-parking-bays-major-parking-rule-shake-up/",
+   "published": "2026-12-18T07:42:52Z",
+   "country": "united kingdom",
+   "category": "politics",
+   "language": "english"
+  },
+  {
+   "id": "7c56dffd8331f04e80b2b29bec335d46",
+   "title": "Parent and child parking bays in major parking rules shake-up starting this week",
+   "source": "Oxford Mail",
+   "link": "https://www.oxfordmail.co.uk/news/national/uk-today/26828522.parent-child-parking-bays-major-parking-rule-shake-up/",
+   "published": "2026-12-18T07:42:52Z",
+   "country": "united kingdom",
+   "category": "politics",
+   "language": "english"
+  },
+  {
+   "id": "92395db38a235258b0238cd9ee35f73a",
+   "title": "Parent and child parking bays in major parking rules shake-up starting this week",
+   "source": "Borehamwood Times",
+   "link": "https://www.borehamwoodtimes.co.uk/news/national/uk-today/26828522.parent-child-parking-bays-major-parking-rule-shake-up/",
+   "published": "2026-12-18T07:42:52Z",
+   "country": "united kingdom",
+   "category": "politics",
+   "language": "english"
+  },
+  {
+   "id": "4c26098fb0babd295b7a236a37e1f273",
+   "title": "Italy Backs Down on Exit Tax After Business Forces Object",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-18/italy-backs-down-on-exit-tax-after-businesses-forces-object",
+   "published": "2026-12-18T07:42:50Z",
+   "country": "united states of america",
+   "category": "politics",
+   "language": "english"
+  },
+  {
+   "id": "a353f4d04051b24b4f3959b92106254b",
+   "title": "New York – Mord an Versicherungschef: Wie lange muss Mangione in Haft?",
+   "source": "Srf",
+   "link": "https://www.srf.ch/news/international/new-york-mord-an-versicherungschef-wie-lange-muss-mangione-in-haft",
+   "published": "2026-12-18T07:42:48Z",
+   "country": "switzerland",
+   "category": "crime",
+   "language": "german"
+  },
+  {
+   "id": "5d69d97246eb9bf140bd88f746442bf7",
+   "title": "Deutsches Konsumklima fällt wegen hoher Preise auf Achtmonatstief",
+   "source": "Finanzen",
+   "link": "https://www.finanzen.at/nachrichten/aktien/deutsches-konsumklima-fallt-wegen-hoher-preise-auf-achtmonatstief-1036846695",
+   "published": "2026-12-18T07:42:41Z",
+   "country": "austria",
+   "category": "top",
+   "language": "german"
+  },
+  {
+   "id": "43b597b391d1aebe2487cc10ad60f78b",
+   "title": "Deutsches Konsumklima fällt wegen hoher Preise auf Achtmonatstief",
+   "source": "Finanzen.ch",
+   "link": "https://www.finanzen.ch/nachrichten/aktien/deutsches-konsumklima-fallt-wegen-hoher-preise-auf-achtmonatstief-1036846694",
+   "published": "2026-12-18T07:42:41Z",
+   "country": "switzerland",
+   "category": "top",
+   "language": "german"
+  },
+  {
+   "id": "90bdc3ffdf2f4c21cd29e24ad53e27eb",
+   "title": "Bulletin AM briefing: House overrides Trump’s Epstein bill veto and Met Office issues Christmas snow verdict",
+   "source": "The Independent",
+   "link": "https://www.independent.co.uk/bulletin/news/bulletin-am-briefing-friday-18-december-b3105024.html",
+   "published": "2026-12-18T07:42:33Z",
+   "country": "united kingdom",
+   "category": "politics",
+   "language": "english"
+  },
+  {
+   "id": "81a5c4154a7c1e08827480746b614a4c",
+   "title": "Wie geht es Ceuta nun nach dem Massenansturm Ende Juli?",
+   "source": "Der Standard",
+   "link": "https://www.derstandard.de/story/3000000354683/wie-geht-es-ceuta-nun-nach-dem-massenansturm-ende-juli",
+   "published": "2026-12-18T07:42:12Z",
+   "country": "germany",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "7449308dfd2f3c7d9593ccff3cbb5e26",
+   "title": "Wie geht es Ceuta nun nach dem Massenansturm Ende Juli?",
+   "source": "Der Standard",
+   "link": "https://www.derstandard.at/story/3000000354683/wie-geht-es-ceuta-nun-nach-dem-massenansturm-ende-juli",
+   "published": "2026-12-18T07:42:12Z",
+   "country": "austria",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "a91e59e2a337801a919702b4c07b8de5",
+   "title": "AMD Aktie: Trendbruch nach 22 Prozent Plus",
+   "source": "Borse Express",
+   "link": "https://www.boerse-express.com/news/articles/amd-aktie-trendbruch-nach-22-prozent-plus-972830",
+   "published": "2026-12-18T07:42:10Z",
+   "country": "austria",
+   "category": "top",
+   "language": "german"
+  },
+  {
+   "id": "21223311898da74c67ae02e14a3bc3e5",
+   "title": "Already some controversy for new council",
+   "source": "Ridgecrestca",
+   "link": "https://www.ridgecrestca.com/news/already-some-controversy-for-new-council/article_8434eee6-b00e-40db-8e47-13b242ea6f8e.html",
+   "published": "2026-12-18T07:42:00Z",
+   "country": "united states of america",
+   "category": "politics",
+   "language": "english"
+  },
+  {
+   "id": "2249d3321159a0db5bb6f827e86f5705",
+   "title": "Hommage à Ginette Kolinka: \"Il est indécent de transformer un hommage national en meeting politique\", juge Marion Maréchal, présidente du parti Identité-Libertés",
+   "source": "Bfm Tv",
+   "link": "https://www.bfmtv.com/politique/video-hommage-a-ginette-kolinka-il-est-indecent-de-transformer-un-hommage-national-en-meeting-politique-juge-marion-marechal-presidente-du-parti-identite-libertes_VN-202612180249.html",
+   "published": "2026-12-18T07:41:57Z",
+   "country": "france",
+   "category": "politics",
+   "language": "french"
+  },
+  {
+   "id": "7ef2a0800ca15dff52047a9fe478ee69",
+   "title": "„Desaster“: Trump schießt plötzlich gegen Merkel",
+   "source": "Ruhr24",
+   "link": "https://www.ruhr24.de/schlagzeilen/trump-merkel-merz-g20-gipfel-windraeder-energiepolitik-weisses-haus-miami-usa-deutschland-94645010.html",
+   "published": "2026-12-18T07:41:48Z",
+   "country": "germany",
+   "category": "crime",
+   "language": "german"
+  },
+  {
+   "id": "73b52a97ea38ab2fadbe9068ef3dc385",
+   "title": "UE: le processus d'adhésion de l'Ukraine, vraie négociation ou posture diplomatique?",
+   "source": "Rfi",
+   "link": "https://www.rfi.fr/fr/europe/20261218-ue-le-processus-d-adh%C3%A9sion-de-l-ukraine-vraie-n%C3%A9gociation-ou-posture-diplomatique",
+   "published": "2026-12-18T07:41:45Z",
+   "country": "france",
+   "category": "politics",
+   "language": "french"
+  },
+  {
+   "id": "7d16cd130f2a0edf52ec7912b6a9ea80",
+   "title": "King Charles told to stay out of politics after House of Lords intervention",
+   "source": "Thenational Scot",
+   "link": "https://www.thenational.scot/news/26828521.king-charles-told-stay-politics-lords-intervention/",
+   "published": "2026-12-18T07:41:29Z",
+   "country": "united kingdom",
+   "category": "politics",
+   "language": "english"
+  },
+  {
+   "id": "8d9c35f65b90789f43b2ae38d1e01c67",
+   "title": "EU-Sanktionen könnten sich auf Schröders Job bei Hyperglobus auswirken",
+   "source": "Loma News",
+   "link": "https://lomazoma.com/eu-sanktionen-koennten-sich-auf-schroeders-job-bei-hyperglobus-auswirken/",
+   "published": "2026-12-18T07:41:28Z",
+   "country": "germany",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "11603d9086b031d9e0166b27f2bb59f7",
+   "title": "Parlamentsbeschluss - Bundeswehr darf Reservisten zu Übungen verdonnern",
+   "source": "Bild",
+   "link": "https://www.bild.de/politik/inland/parlamentsbeschluss-bundeswehr-darf-reservisten-zu-uebungen-verpflichten-6b24ce5f6c464769a4e8351d",
+   "published": "2026-12-18T07:41:07Z",
+   "country": "germany",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "85353e7b11c570a30ec78766b69596be",
+   "title": "Kinder- und Jugendhilfe: Gefährdungsmeldungen nehmen vor Weihnachten zu",
+   "source": "Puls 24",
+   "link": "https://news.joyn.at/themen/panorama/kinder-und-jugendhilfe-gefaehrdungsmeldungen-nehmen-vor-weihnachten-zu-234208",
+   "published": "2026-12-18T07:41:06Z",
+   "country": "austria",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "2432f771f97c967cd124160d47f07dbb",
+   "title": "Große Bescherung: 1.370 Geschenke in der Reutlinger Citykirche",
+   "source": "Reutlinger General-anzeiger",
+   "link": "https://www.gea.de/reutlingen_artikel,-gro%C3%9Fe-bescherung-1-370-geschenke-in-der-reutlinger-citykirche-_arid,7179581.html",
+   "published": "2026-12-18T07:41:00Z",
+   "country": "germany",
+   "category": "lifestyle",
+   "language": "german"
+  },
+  {
+   "id": "7a342b3a3c55f6a02b3b869d3388cac3",
+   "title": "Direktorin abgesetzt: \"Angst und Schock\" unter Eltern",
+   "source": "Heute",
+   "link": "https://www.heute.at/s/direktorin-abgesetzt-angst-und-schock-unter-eltern-120298485",
+   "published": "2026-12-18T07:40:59Z",
+   "country": "austria",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "c149e8f017e173bb2ef7246a914fa03c",
+   "title": "Julia Klöckner unterstützt die Tafel",
+   "source": "Allgemeine Zeitung",
+   "link": "https://www.allgemeine-zeitung.de/lokales/bad-kreuznach/julia-kloeckner-unterstuetzt-die-tafel-7475861",
+   "published": "2026-12-18T07:40:52Z",
+   "country": "germany",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "edba8f93e0a2e2eb955073d1c9c1ceaf",
+   "title": "PAPITA.co Launches Doorstep Delivery with Prepaid Customs Duties and Taxes in India",
+   "source": "Bignewsnetwork",
+   "link": "http://bignewsnetwork.com/news/279511126/papitaco-launches-doorstep-delivery-with-prepaid-customs-duties-and-taxes-in-india",
+   "published": "2026-12-18T07:40:50Z",
+   "country": "india",
+   "category": "politics",
+   "language": "english"
+  },
+  {
+   "id": "7e9a039c56fd310beb157d3497a6b0c4",
+   "title": "Phoenix Mecano in Stein am Rhein stellt Sparte neu auf",
+   "source": "Shn Ch",
+   "link": "https://www.shn.ch/region/stein-diessenhofen/2026-12-18/phoenix-mecano-in-stein-am-rhein-stellt-sparte-neu-auf",
+   "published": "2026-12-18T07:40:47Z",
+   "country": "switzerland",
+   "category": "technology",
+   "language": "german"
+  },
+  {
+   "id": "e5d1186839a553f557e74c7de0843c9f",
+   "title": "Hommage à Ginette Kolinka: \"le propre d'un hommage national c'est d'accueillir tous les représentants de la Nation\", assure Marion Maréchal, présidente du parti Identité-Libertés",
+   "source": "Bfm Tv",
+   "link": "https://www.bfmtv.com/politique/video-hommage-a-ginette-kolinka-le-propre-d-un-hommage-national-c-est-d-accueillir-tous-les-representants-de-la-nation-assure-marion-marechal-presidente-du-parti-identite-libertes_VN-202612180247.html",
+   "published": "2026-12-18T07:40:47Z",
+   "country": "france",
+   "category": "politics",
+   "language": "french"
+  },
+  {
+   "id": "6d514fa3c75d73368cfb1e71151861cc",
+   "title": "Trump’s defeat over the Epstein files may signal a weakening grip on his own party",
+   "source": "Daily Press",
+   "link": "https://www.dailypress.com/2026/12/18/trump-defeat-epstein-files/",
+   "published": "2026-12-18T07:40:42Z",
+   "country": "united states of america",
+   "category": "politics",
+   "language": "english"
+  },
+  {
+   "id": "55c3ccebb11f801ed4862af866ec8d76",
+   "title": "Trump’s defeat over the Epstein files may signal a weakening grip on his own party",
+   "source": "The Morning Sun",
+   "link": "https://www.themorningsun.com/2026/12/18/trump-defeat-epstein-files/",
+   "published": "2026-12-18T07:40:42Z",
+   "country": "united states of america",
+   "category": "politics",
+   "language": "english"
+  },
+  {
+   "id": "df63242b71754f507ce908abfcc678ac",
+   "title": "Demande de fermeture de CNews par LFI : « Interdire les médias qui nous dérangent est le début du totalitarisme », estime Jérémie Patrier-Leitus",
+   "source": "Europe1",
+   "link": "https://www.europe1.fr/politique/demande-de-fermeture-de-cnews-par-lfi-interdire-les-medias-qui-nous-derangent-est-le-debut-du-totalitarisme-estime-jeremie-patrier-leitus-1260824",
+   "published": "2026-12-18T07:40:10Z",
+   "country": "france",
+   "category": "politics",
+   "language": "french"
+  },
+  {
+   "id": "efc7edab3fabcabe59cdb60cdb88f0bd",
+   "title": "« Ils veulent pouvoir serrer la main du maire, obtenir des réponses en direct ». À Hyères, les Comités d’intérêt local souhaitent le maintien du lien entre élus et adhérents lors des assemblées générales",
+   "source": "Nice-matin",
+   "link": "https://www.nicematin.com/societe/vie-locale/ils-veulent-pouvoir-serrer-la-main-du-maire-obtenir-des-reponses-en-direct-a-hyeres-les-comites-d-interet-local-souhaitent-le-maintien-du-lien-entre-elus-et-adherents-lors-des-assemblees-generales-10776544",
+   "published": "2026-12-18T07:40:09Z",
+   "country": "france",
+   "category": "politics",
+   "language": "french"
+  },
+  {
+   "id": "19f18e09c3550a6bba9187964f0e5552",
+   "title": "« Notre patrimoine n’appartient ni aux milliardaires ni à l’extrême droite » : 45 organisations azuréennes et varoises s’opposent à la venue du Canon français à Grasse",
+   "source": "Nice-matin",
+   "link": "https://www.nicematin.com/societe/polemique/notre-patrimoine-n-appartient-ni-aux-milliardaires-ni-a-l-extreme-droite-45-organisations-azureennes-et-varoises-s-opposent-a-la-venue-du-canon-francais-a-grasse-10777717",
+   "published": "2026-12-18T07:39:41Z",
+   "country": "france",
+   "category": "politics",
+   "language": "french"
+  },
+  {
+   "id": "a45423826978078eb47ef68700957583",
+   "title": "Amazon se lance dans la livraison de produits frais et met fin à son partenariat avec Monoprix",
+   "source": "Sudouest",
+   "link": "https://www.sudouest.fr/economie/commerces/amazon-se-lance-dans-la-livraison-de-produits-frais-et-met-fin-a-son-partenariat-avec-monoprix-31964607.php",
+   "published": "2026-12-18T07:39:10Z",
+   "country": "france",
+   "category": "business",
+   "language": "french"
+  },
+  {
+   "id": "90ce1f5c059e78c0fabf5ede4a1938a2",
+   "title": "INTERPARFUMS SA : Sous les résistances, une consolidation est probable",
+   "source": "Boursorama",
+   "link": "https://www.boursorama.com/bourse/actualites/interparfums-sa-sous-les-resistances-une-consolidation-est-probable-8354254da77d40ebd16ff0565a6bb0d2",
+   "published": "2026-12-18T07:39:00Z",
+   "country": "france",
+   "category": "business",
+   "language": "french"
+  },
+  {
+   "id": "bbf80214ccc011c8dd148aa6d1308c97",
+   "title": "La Turquie s'engage à défendre ses intérêts commerciaux face aux règles de l'UE relatives au label “Made in Europe”",
+   "source": "Boursorama",
+   "link": "https://www.boursorama.com/bourse/actualites/la-turquie-s-engage-a-defendre-ses-interets-commerciaux-face-aux-regles-de-l-ue-relatives-au-label-made-in-europe-a9127f09382b060f42542acc5affdeda",
+   "published": "2026-12-18T07:38:54Z",
+   "country": "france",
+   "category": "business",
+   "language": "french"
+  },
+  {
+   "id": "c970700e366bebab72f061293ad4a712",
+   "title": "Geheim-Umfrage: Zwei ORF-Stars im Rennen um VdB-Nachfolge?",
+   "source": "Salzburg24",
+   "link": "https://www.salzburg24.at/news/oesterreich/geheim-umfrage-zur-hofburg-wahl-2028-steigen-zwei-orf-stars-in-den-ring-art-348289",
+   "published": "2026-12-18T07:38:45Z",
+   "country": "austria",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "427ed6a06d4249e70a5f307d25579ef1",
+   "title": "76 Arbeitsplätze - Großkunde sprang ab: Metallverarbeiter insolvent",
+   "source": "Kronen Zeitung",
+   "link": "https://www.krone.at/4418486",
+   "published": "2026-12-18T07:37:36Z",
+   "country": "austria",
+   "category": "top",
+   "language": "german"
+  },
+  {
+   "id": "f55dab46ba1d1e937caaff5db0e45002",
+   "title": ": Kanalisation am Gerberweg wird im Frühling saniert",
+   "source": "Bärnerbär",
+   "link": "https://baernerbaer.ch/ort/nidau/nidau-be-kanalisation-am-gerberweg-wird-im-fruhling-saniert-67217202",
+   "published": "2026-12-18T07:37:33Z",
+   "country": "switzerland",
+   "category": "environment",
+   "language": "german"
+  },
+  {
+   "id": "f0885bee3c5a05b6d42fe06d82b4fca7",
+   "title": ": Damian Kessi rückt für Sarah Weber in den Stadtrat nach",
+   "source": "Bärnerbär",
+   "link": "https://baernerbaer.ch/ort/nidau/nidau-be-damian-kessi-ruckt-fur-sarah-weber-in-den-stadtrat-nach-67217200",
+   "published": "2026-12-18T07:36:21Z",
+   "country": "switzerland",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "d3bfc9d931513d276b4a98ea7ca7bcc2",
+   "title": "Krieg in der Ukraine – Ukraine greift erneut die Krimbrücke an",
+   "source": "Srf",
+   "link": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-ukraine-greift-erneut-die-krimbruecke-an",
+   "published": "2026-12-18T07:36:21Z",
+   "country": "switzerland",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "60cb78d36fdd9de3d817317eac7feb0e",
+   "title": ": Stadt gibt sich erstmals einen Massnahmenplan Integration",
+   "source": "Bärnerbär",
+   "link": "https://baernerbaer.ch/ort/nidau/nidau-be-stadt-gibt-sich-erstmals-einen-massnahmenplan-integration-67217198",
+   "published": "2026-12-18T07:35:24Z",
+   "country": "switzerland",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "da86f739508439ffe53ec88878faacaa",
+   "title": "EU drängt Ukraine zu Reformtempo: bis zu 90 Milliarden Euro Hilfe für 2027",
+   "source": "Euronews De",
+   "link": "https://de.euronews.com/2026/12/18/eu-drangt-ukraine-zu-reformtempo-bis-zu-90-milliarden-euro-hilfe-fur-2027",
+   "published": "2026-12-18T07:30:56Z",
+   "country": "iceland",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "89285a628549eef057bab30758868ba1",
+   "title": "Epstein-Veto fliegt Donald Trump um die Ohren",
+   "source": "Salzburger Nachrichten",
+   "link": "https://www.sn.at/politik/weltpolitik/epstein-veto-fliegt-donald-trump-um-die-ohren-art-689990",
+   "published": "2026-12-18T07:30:00Z",
+   "country": "austria",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "004c1c5cff292280306defe5ef9bebe5",
+   "title": "Harry & Meghan besuchen heimlich das Grab der Queen",
+   "source": "Heute",
+   "link": "https://www.heute.at/s/harry-meghan-besuchen-heimlich-das-queen-grab-120298404",
+   "published": "2026-12-18T07:29:19Z",
+   "country": "austria",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "741fba2a8a2cd842ef8d8210c176e4d9",
+   "title": "Kinder- und Jugendhilfe: Mehr Gefährdungsmeldungen vor Weihnachten",
+   "source": "Die Presse",
+   "link": "https://www.diepresse.com/41561199/kinder-und-jugendhilfe-mehr-gefaehrdungsmeldungen-vor-weihnachten",
+   "published": "2026-12-18T07:26:38Z",
+   "country": "austria",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "e584c0c0f0988e26347f04d617cdd239",
+   "title": "Wahlkampf ums Gemeindepräsidium",
+   "source": "Appenzell24",
+   "link": "https://appenzell24.ch/news/wahlkampf-ums-gemeindepraesidium/",
+   "published": "2026-12-18T07:20:28Z",
+   "country": "switzerland",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "cd447ed8d0d4a8580c44dee67e50b181",
+   "title": "Taiwan: Warum Peking keine Invasion braucht",
+   "source": "Finanz Und Wirtschaft",
+   "link": "https://www.fuw.ch/taiwan-warum-peking-keine-invasion-braucht-396576999806",
+   "published": "2026-12-18T06:59:06Z",
+   "country": "switzerland",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "a80764c1c5595cb4bf41aaf59dd2f239",
+   "title": "Asmallworld will Liotard-Vogt zurück in den Verwaltungsrat holen",
+   "source": "Finanz Und Wirtschaft",
+   "link": "https://www.fuw.ch/asmallworld-will-liotard-vogt-zurueck-in-den-verwaltungsrat-holen-398497619985",
+   "published": "2026-12-18T06:53:20Z",
+   "country": "switzerland",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "d9874af6c575e313bde6df2665ac31ca",
+   "title": "US-Kongress überstimmt Trump – Epstein-Akten: Was bedeutet Trumps Niederlage für seine Macht?",
+   "source": "Srf",
+   "link": "https://www.srf.ch/news/international/usa/us-kongress-ueberstimmt-trump-epstein-akten-was-bedeutet-trumps-niederlage-fuer-seine-macht",
+   "published": "2026-12-18T06:43:39Z",
+   "country": "switzerland",
+   "category": "politics",
+   "language": "german"
+  },
+  {
+   "id": "3b3ad95d9cebeb04e38972d1f48e0cbd",
+   "title": "Kinder und Jugendliche in Not – Guy Parmelin: «Dass Solidarität da ist, ist ein gutes Zeichen»",
+   "source": "Srf",
+   "link": "https://www.srf.ch/radio-srf-1/kinder-und-jugendliche-in-not-guy-parmelin-dass-solidaritaet-da-ist-ist-ein-gutes-zeichen",
+   "published": "2026-12-18T06:41:37Z",
+   "country": "switzerland",
+   "category": "lifestyle",
+   "language": "german"
+  },
+  {
+   "id": "bed3e13b31208ac703154745cb3c758a",
+   "title": "Selenskyj hat Trump abgeschrieben, EU-Kriegspolitik in Trümmern. Freundschaft statt Feindschaft mit China! Harte Linie: London feuert gegen Moskau",
+   "source": "Die Weltwoche",
+   "link": "https://weltwoche.ch/daily/selenskyj-hat-trump-abgeschrieben-eu-kriegspolitik-in-truemmern-freundschaft-statt-feindschaft-mit-china-harte-linie-london-feuert-gegen-moskau/",
+   "published": "2026-12-18T06:30:07Z",
+   "country": "switzerland",
+   "category": "politics",
+   "language": "german"
+  },
   {
    "id": "8f1caed84302cead2b85d96b199e0de6",
    "title": "$46 million of taxpayers' money goes to cooling California",
@@ -225,16 +1375,6 @@
    "language": "english"
   },
   {
-   "id": "90bad14b5bb5f5eb07bdff08d49f1ad3",
-   "title": "Intuit-Führungskraft veräußert Unternehmensaktien im Wert von 6,38 Millionen $",
-   "source": "Investing - Ihr",
-   "link": "https://de.investing.com/news/insider-trading-news/intuitfuhrungskraft-verausert-unternehmensaktien-im-wert-von-638-millionen--93CH-3817068",
-   "published": "2026-12-17T23:18:56Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
    "id": "51c0475a16ee02ed89561f139fcb0c39",
    "title": "Make Your Next Business Move Count, Smarter Hospitality Sourcing With HORECA KE",
    "source": "Go Places Digital",
@@ -310,26 +1450,6 @@
    "source": "Bundle",
    "link": "https://www.bundle.app/de/finanzen/international-seaways-ceo-lois-zabrocky-verauert-aktien-im-wert-von-rund-184000-us-dollar-von-investingcom-45E2C4DB-D616-503F-8C03-2C3928FAE9BF",
    "published": "2026-12-17T23:17:35Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "52752860a05a187de8119e9224e1b3fe",
-   "title": "International Seaways: CEO Lois Zabrocky veräußert Aktien im Wert von rund 184.000 US-Dollar",
-   "source": "Investing - Ihr",
-   "link": "https://de.investing.com/news/insider-trading-news/international-seaways-ceo-lois-zabrocky-verausert-aktien-im-wert-von-rund-184000-usdollar-93CH-3817067",
-   "published": "2026-12-17T23:17:35Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "761618ce21f233a6ead68c481727a5c3",
-   "title": "Kingsway: Finanzvorstand Kent Hansen erwirbt Aktien im Wert von 1.559 US-Dollar",
-   "source": "Investing - Ihr",
-   "link": "https://de.investing.com/news/insider-trading-news/kingsway-finanzvorstand-kent-hansen-erwirbt-aktien-im-wert-von-1559-usdollar-93CH-3817066",
-   "published": "2026-12-17T23:17:13Z",
    "country": "germany",
    "category": "top",
    "language": "german"
@@ -535,16 +1655,6 @@
    "language": "french"
   },
   {
-   "id": "ae4e1df6fd8ffc8a5df179a36c079bec",
-   "title": "Les sénateurs démocrates affirment que le programme d'accès au haut débit de Trump favorise injustement SpaceX",
-   "source": "Boursorama",
-   "link": "https://www.boursorama.com/bourse/actualites/les-senateurs-democrates-affirment-que-le-programme-d-acces-au-haut-debit-de-trump-favorise-injustement-spacex-36d57baf203c5f87c1b7506b7e176562",
-   "published": "2026-12-17T23:09:09Z",
-   "country": "france",
-   "category": "business",
-   "language": "french"
-  },
-  {
    "id": "e48cc6a7d23caa08d0edde66f571ea60",
    "title": "Redemarathon im Vorarlberger Landtag dauerte acht Stunden",
    "source": "Salzburger Nachrichten",
@@ -553,26 +1663,6 @@
    "country": "austria",
    "category": "politics",
    "language": "german"
-  },
-  {
-   "id": "6c5c8ee6e46c7794d12ae5ce20de92c9",
-   "title": "FORUM BFM - \"Tous ensemble, il va falloir qu'on trouve une solution\", lance Lola-Fleur, militante LFI",
-   "source": "Bfm Tv",
-   "link": "https://www.bfmtv.com/societe/video-forum-bfm-tous-ensemble-il-va-falloir-qu-on-trouve-une-solution-lance-lola-fleur-militante-lfi_VN-202612171071.html",
-   "published": "2026-12-17T23:08:24Z",
-   "country": "france",
-   "category": "politics",
-   "language": "french"
-  },
-  {
-   "id": "d5c7a0de04db4f90ebdd0e545ca9ab83",
-   "title": "La société singapourienne Sembcorp signe un accord d'approvisionnement en électricité avec Micron et annonce un projet de 1,9 milliard de dollars",
-   "source": "Boursorama",
-   "link": "https://www.boursorama.com/bourse/actualites/la-societe-singapourienne-sembcorp-signe-un-accord-d-approvisionnement-en-electricite-avec-micron-et-annonce-un-projet-de-1-9-milliard-de-dollars-c4f97f6c4788d2b30c50513f83372981",
-   "published": "2026-12-17T23:08:11Z",
-   "country": "france",
-   "category": "business",
-   "language": "french"
   },
   {
    "id": "1957957a6682a89f03ea3ca5171c0905",
@@ -695,16 +1785,6 @@
    "language": "german"
   },
   {
-   "id": "93211a723cb10651f34c910ffbd8f8ea",
-   "title": "FORUM BFM - \"N'écoutez pas trop les politiciens, ils se servent de vous pour faire leur campagne\", lance Jacky, retraité, aux jeunes",
-   "source": "Bfm Tv",
-   "link": "https://www.bfmtv.com/societe/video-forum-bfm-n-ecoutez-pas-trop-les-politiciens-ils-se-servent-de-vous-pour-faire-leur-campagne-lance-jacky-retraite-aux-jeunes_VN-202612171066.html",
-   "published": "2026-12-17T23:04:12Z",
-   "country": "france",
-   "category": "politics",
-   "language": "french"
-  },
-  {
    "id": "f461510a23c2d976b67c9a9a4b59a4eb",
    "title": "Dans le nord de la France, les femmes exilées sont de plus en plus nombreuses",
    "source": "Rfi",
@@ -713,36 +1793,6 @@
    "country": "france",
    "category": "politics",
    "language": "french"
-  },
-  {
-   "id": "c8a115d3e88057a85d24ed8885f60eae",
-   "title": "Cameroun: à Eseka, la construction d'un mausolée en l'honneur du leader indépendantiste Ruben Um Nyobe",
-   "source": "Rfi",
-   "link": "https://www.rfi.fr/fr/podcasts/reportage-afrique/20261217-cameroun-%C3%A0-eseka-la-construction-d-un-mausol%C3%A9e-en-l-honneur-du-leader-ind%C3%A9pendantiste-ruben-um-nyobe",
-   "published": "2026-12-17T23:03:36Z",
-   "country": "france",
-   "category": "politics",
-   "language": "french"
-  },
-  {
-   "id": "146ffd9f8e894ac22cc6c92165748ac7",
-   "title": "Micron souligne la pression exercée sur la demande de puces par les contrôles à l'exportation et la faiblesse en Chine",
-   "source": "Boursorama",
-   "link": "https://www.boursorama.com/bourse/actualites/micron-souligne-la-pression-exercee-sur-la-demande-de-puces-par-les-controles-a-l-exportation-et-la-faiblesse-en-chine-bb12b7f9523e91977d90772dff00b340",
-   "published": "2026-12-17T23:03:12Z",
-   "country": "france",
-   "category": "business",
-   "language": "french"
-  },
-  {
-   "id": "baf594597d759e2e1fa9c0255580965f",
-   "title": "Applovin Aktie: Jefferies sieht Marken-Turbo",
-   "source": "Borse Express",
-   "link": "https://www.boerse-express.com/news/articles/applovin-aktie-jefferies-sieht-marken-turbo-972721",
-   "published": "2026-12-17T23:01:07Z",
-   "country": "austria",
-   "category": "top",
-   "language": "german"
   },
   {
    "id": "ee236ff27e9bde91751869172cfc838e",
@@ -895,26 +1945,6 @@
    "language": "german"
   },
   {
-   "id": "ff8122919356b9d1aa066a174d2e1197",
-   "title": "Micron Technology Aktie: Rekordzahlen, trotzdem im Minus",
-   "source": "Borse Express",
-   "link": "https://www.boerse-express.com/news/articles/micron-technology-aktie-rekordzahlen-trotzdem-im-minus-972719",
-   "published": "2026-12-17T22:27:10Z",
-   "country": "austria",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "a44d85e782f082380320fbcfd7ad55f7",
-   "title": "Nike Sector Perform",
-   "source": "Finanzen",
-   "link": "https://www.finanzen.at/analyse/nike-sector-perform-1125576",
-   "published": "2026-12-17T22:23:44Z",
-   "country": "austria",
-   "category": "top",
-   "language": "german"
-  },
-  {
    "id": "f29fd9ebc075d955ca25e50bf447cd6a",
    "title": "Von der Leyen sagt Serbien Hilfe nach Katastrophe zu",
    "source": "News.at",
@@ -925,31 +1955,11 @@
    "language": "german"
   },
   {
-   "id": "afbb1bd12d9b97e2583a71254e9f1f8c",
-   "title": "Trendwende braucht Zeit: Nike-Zahlen verfehlen Erwartungen",
-   "source": "Finanzen",
-   "link": "https://www.finanzen.at/nachrichten/aktien/trendwende-braucht-zeit-nike-zahlen-verfehlen-erwartungen-1036846423",
-   "published": "2026-12-17T22:20:26Z",
-   "country": "austria",
-   "category": "top",
-   "language": "german"
-  },
-  {
    "id": "d2a52172b82042d3f9afc9e927564efc",
    "title": "Bei Besiktas-Spiel: Bayer bestätigt \"eigenmächtige Kontrollen\"",
    "source": "Liga Portal",
    "link": "https://www.ligaportal.at/international/europa-league/96359-bei-besiktas-spiel-bayer-bestaetigt-eigenmaechtige-kontrollen",
    "published": "2026-12-17T21:57:00Z",
-   "country": "austria",
-   "category": "politics",
-   "language": "german"
-  },
-  {
-   "id": "3c13db957be00d5da4315a7fe5989843",
-   "title": "Venezuelas Ex-Staatschef Maduro fordert erneut Einstellung von US-Verfahren",
-   "source": "Finanzen",
-   "link": "https://www.finanzen.at/nachrichten/aktien/venezuelas-ex-staatschef-maduro-fordert-erneut-einstellung-von-us-verfahren-1036846418",
-   "published": "2026-12-17T21:55:17Z",
    "country": "austria",
    "category": "politics",
    "language": "german"
@@ -1115,16 +2125,6 @@
    "language": "german"
   },
   {
-   "id": "132841e86b940990e00f15566f29c3ae",
-   "title": "Trump met son veto à une loi pour la transparence dans l'affaire Epstein",
-   "source": "Boursorama",
-   "link": "https://www.boursorama.com/videos/actualites/trump-met-son-veto-a-une-loi-pour-la-transparence-dans-l-affaire-epstein-e969b421173394b773c19647c59c9a81",
-   "published": "2026-12-17T11:37:40Z",
-   "country": "france",
-   "category": "business",
-   "language": "french"
-  },
-  {
    "id": "fa866374e2ec42db9ae92e793133f182",
    "title": "Manuela Schwesig: Kinder, Ehemann, Krebs – Wichtige Infos im Steckbrief",
    "source": "Westfalische Rundschau",
@@ -1253,16 +2253,6 @@
    "country": "united kingdom",
    "category": "politics",
    "language": "english"
-  },
-  {
-   "id": "d40fd6f825cf26364cd0d65b97f687a8",
-   "title": "Spotify: Guggenheim bekräftigt Kaufempfehlung trotz Restrukturierungsaufwand",
-   "source": "Investing - Ihr",
-   "link": "https://de.investing.com/news/analyst-ratings/spotify-guggenheim-bekraftigt-kaufempfehlung-trotz-restrukturierungsaufwand-93CH-3816011",
-   "published": "2026-12-17T11:37:10Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
   },
   {
    "id": "f7a476bc504e35771923f06f01af7bac",
@@ -1433,16 +2423,6 @@
    "country": "united kingdom",
    "category": "business",
    "language": "english"
-  },
-  {
-   "id": "a9efa577544945629f2a36939197c262",
-   "title": "Hommage à Ginette Kolinka: Emmanuel Macron fustige les \"assassins de mémoire\" et dénonce \"l'offense insupportable\" de Jean-Marie Le Pen sur \"le point de détail de l'Histoire\"",
-   "source": "Bfm Tv",
-   "link": "https://www.bfmtv.com/societe/hommage-a-ginette-kolinka-emmanuel-macron-fustige-les-assassins-de-memoire-et-denonce-l-offense-insupportable-de-jean-marie-le-pen-sur-le-point-de-detail-de-l-histoire_AN-202612170451.html",
-   "published": "2026-12-17T11:36:09Z",
-   "country": "france",
-   "category": "politics",
-   "language": "french"
   },
   {
    "id": "287fc6ece6251708c46af9197252a73d",
@@ -1755,16 +2735,6 @@
    "language": "french"
   },
   {
-   "id": "fd4857028a84a56ded7f046defbb5d74",
-   "title": "Meta-Aktie gesucht: Strengere Zeitlimits für Jugendliche in den USA - Droht eine Strafe der EU?",
-   "source": "Finanzen.ch",
-   "link": "https://www.finanzen.ch/nachrichten/aktien/meta-aktie-gesucht-strengere-zeitlimits-fuer-jugendliche-in-den-usa-droht-eine-strafe-der-eu-1036845265",
-   "published": "2026-12-17T11:33:01Z",
-   "country": "switzerland",
-   "category": "politics",
-   "language": "german"
-  },
-  {
    "id": "74ef26acf31102c23e98f4c170a1fb8d",
    "title": "Europe is speed-building an alternative to US-made Patriot batteries. Here's why",
    "source": "The Independent",
@@ -1775,26 +2745,6 @@
    "language": "english"
   },
   {
-   "id": "ccb7e77787b0a476bf7dc3fff0496120",
-   "title": "Whale bone, alligator skull and rhino skin seized in Border Force crackdown",
-   "source": "The Independent",
-   "link": "https://www.independent.co.uk/bulletin/news/border-force-endangered-species-seized-b3104473.html",
-   "published": "2026-12-17T11:31:30Z",
-   "country": "united kingdom",
-   "category": "politics",
-   "language": "english"
-  },
-  {
-   "id": "c1a32412961a61c92b9462eebd08ebf8",
-   "title": "EssilorLuxottica Neutral",
-   "source": "Finanzen.ch",
-   "link": "https://www.finanzen.ch/analyse/essilorluxottica-neutral-1125563",
-   "published": "2026-12-17T11:31:16Z",
-   "country": "switzerland",
-   "category": "business",
-   "language": "german"
-  },
-  {
    "id": "2b725dfee6e52c66c461793bd87a7fee",
    "title": "Bundesheer setzt Wehrdienstreform ab 2027 um",
    "source": "Ots",
@@ -1802,16 +2752,6 @@
    "published": "2026-12-17T11:31:03Z",
    "country": "austria",
    "category": "politics",
-   "language": "german"
-  },
-  {
-   "id": "e67830ba04d7aac7a75dc68f26f2cb2e",
-   "title": "Siemens Buy",
-   "source": "Finanzen.ch",
-   "link": "https://www.finanzen.ch/analyse/siemens-buy-1125564",
-   "published": "2026-12-17T11:30:10Z",
-   "country": "switzerland",
-   "category": "business",
    "language": "german"
   },
   {
@@ -1875,16 +2815,6 @@
    "language": "german"
   },
   {
-   "id": "768e5cf5b49ab9e20356f36812d036c6",
-   "title": "FPÖ – Mayer: „Sorgen der Bürger in der Migrationspolitik müssen endlich Gehör finden“",
-   "source": "Ots",
-   "link": "https://www.ots.at/presseaussendung/OTS_20261217_OTS0116/fpoe-mayer-sorgen-der-buerger-in-der-migrationspolitik-muessen-endlich-gehoer-finden",
-   "published": "2026-12-17T11:24:33Z",
-   "country": "austria",
-   "category": "politics",
-   "language": "german"
-  },
-  {
    "id": "4ac4ec1041a78ec35808533e5aa34f6b",
    "title": "So viel verdienen Menschen in deinem Alter: Schweizer Löhne im Vergleich",
    "source": "Südostschweiz",
@@ -1905,16 +2835,6 @@
    "language": "german"
   },
   {
-   "id": "d6cd84dde7371e243a6f4133c15c7594",
-   "title": "Ukraine und Moldau nehmen weitere Hürde auf dem Weg in EU",
-   "source": "Cash",
-   "link": "https://www.cash.ch/news/ukraine-und-moldau-nehmen-weitere-hurde-auf-dem-weg-in-eu-993642",
-   "published": "2026-12-17T11:20:32Z",
-   "country": "switzerland",
-   "category": "politics",
-   "language": "german"
-  },
-  {
    "id": "cf176613880d29ee6f2f7321d47faf85",
    "title": "Urteil zu Schulkosten: Aargauer Eltern scheitern mit Forderung nach 52’930 Franken für Privatschule",
    "source": "Bz Berner Zeitung",
@@ -1922,16 +2842,6 @@
    "published": "2026-12-17T11:20:30Z",
    "country": "switzerland",
    "category": "lifestyle",
-   "language": "german"
-  },
-  {
-   "id": "57a5c8663f50837bcfc3f267592dc2ae",
-   "title": "Aktien Europa: Technologiewerte führen Erholung an",
-   "source": "Cash",
-   "link": "https://www.cash.ch/news/aktien-europa-technologiewerte-fuhren-erholung-an-993641",
-   "published": "2026-12-17T11:20:15Z",
-   "country": "switzerland",
-   "category": "top",
    "language": "german"
   },
   {
@@ -2103,16 +3013,6 @@
    "country": "germany",
    "category": "business",
    "language": "german"
-  },
-  {
-   "id": "f097970ae73c0332632be3f28fb45a20",
-   "title": "Currys lifts dividend by 33% as first-half profits surge despite slowing sales growth",
-   "source": "Yahoo! News",
-   "link": "https://uk.finance.yahoo.com/news/currys-lifts-dividend-33-first-074300043.html",
-   "published": "2026-12-17T07:43:00Z",
-   "country": "united kingdom",
-   "category": "business",
-   "language": "english"
   },
   {
    "id": "9255db4062d2548eb980252e1ca1473c",
@@ -2340,16 +3240,6 @@
    "source": "Gmx",
    "link": "https://www.gmx.net/magazine/politik/videos/inland/besserer-mieterschutz-bundestag-reformpaket-beschliessen-43061100",
    "published": "2026-12-17T07:41:39Z",
-   "country": "germany",
-   "category": "politics",
-   "language": "german"
-  },
-  {
-   "id": "88a9bd3dfeca664b0848860c68d3a7f2",
-   "title": "Handelsabkommen EU-Indien: Gigantischer Deal sorgt für politisches Kopfzerbrechen",
-   "source": "Loma News",
-   "link": "https://lomazoma.com/handelsabkommen-eu-indien-gigantischer-deal-sorgt-fuer-politisches-kopfzerbrechen/",
-   "published": "2026-12-17T07:41:38Z",
    "country": "germany",
    "category": "politics",
    "language": "german"
@@ -2615,16 +3505,6 @@
    "language": "german"
   },
   {
-   "id": "9b4f7c22e29c04accdcf8b76a5e20fb1",
-   "title": "USA warnen Amerikaner in einem Land vor drohenden Luftangriffen: „Halten Sie sich von Glastüren fern“",
-   "source": "Loma News",
-   "link": "https://lomazoma.com/usa-warnen-amerikaner-in-einem-land-vor-drohenden-luftangriffen-halten-sie-sich-von-glastueren-fern/",
-   "published": "2026-12-17T07:38:34Z",
-   "country": "germany",
-   "category": "politics",
-   "language": "german"
-  },
-  {
    "id": "547f81ffd5a04a48efdeec7f77e7ede6",
    "title": "Echt jetzt? Wer die Musterung zur Bundeswehr schwänzt zahlt 5 Euro Strafe",
    "source": "Euronews De",
@@ -2705,16 +3585,6 @@
    "language": "german"
   },
   {
-   "id": "d045cfaddf5dc910b6843f3b7335458c",
-   "title": "\"Promihof\": Spuck-Attacke endet mit Rauswurf",
-   "source": "Heute",
-   "link": "https://www.heute.at/s/promihof-spuck-attacke-endet-mit-rauswurf-120297931",
-   "published": "2026-12-17T07:34:21Z",
-   "country": "austria",
-   "category": "politics",
-   "language": "german"
-  },
-  {
    "id": "7b0203ff04ccc9ce79815cd774b2c46c",
    "title": "Argentiniens Parlament ändert Regeln vor Präsidentenwahl 2027",
    "source": "Hoefner",
@@ -2731,36 +3601,6 @@
    "link": "https://www.sn.at/politik/weltpolitik/venezuelas-ex-praesident-maduro-vor-neuer-richterin-art-689775",
    "published": "2026-12-17T07:33:00Z",
    "country": "austria",
-   "category": "politics",
-   "language": "german"
-  },
-  {
-   "id": "e7a045b8054ace15ef587112450f5637",
-   "title": "Handelsabkommen EU–Indien: gigantischer Deal bringt politische Kopfschmerzen",
-   "source": "Euronews De",
-   "link": "https://de.euronews.com/2026/12/17/handelsabkommen-euindien-gigantischer-deal-bringt-politische-kopfschmerzen",
-   "published": "2026-12-17T07:32:33Z",
-   "country": "andorra",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "d26b32bfb3870ba8ca518d819a525df8",
-   "title": "20 Fragen an Elke Kahr - Belästigte Mitarbeiterin wird Fall für Gemeinderat",
-   "source": "Kronen Zeitung",
-   "link": "https://www.krone.at/4416676",
-   "published": "2026-12-17T07:30:57Z",
-   "country": "austria",
-   "category": "politics",
-   "language": "german"
-  },
-  {
-   "id": "ba9682055aaebd83217e291791af9482",
-   "title": "Wintersession im Bundeshaus – Der Sprint nach dem Marathon: Kurze Beratungen in Bundesbern",
-   "source": "Srf",
-   "link": "https://www.srf.ch/news/schweiz/wintersession-im-bundeshaus-der-sprint-nach-dem-marathon-kurze-beratungen-in-bundesbern",
-   "published": "2026-12-17T07:30:06Z",
-   "country": "switzerland",
    "category": "politics",
    "language": "german"
   },
@@ -2792,36 +3632,6 @@
    "published": "2026-12-17T07:22:33Z",
    "country": "austria",
    "category": "politics",
-   "language": "german"
-  },
-  {
-   "id": "356ce67d5a78330f6cb396f2ea69e0ce",
-   "title": "Thailand: Letzte Ehre für Königin Sirikit",
-   "source": "Heute",
-   "link": "https://www.heute.at/s/thailand-letzte-ehre-fuer-koenigin-sirikit-120297891",
-   "published": "2026-12-17T07:20:48Z",
-   "country": "austria",
-   "category": "lifestyle",
-   "language": "german"
-  },
-  {
-   "id": "330a76ef1ccb9bd5c7f7e9613a0ee786",
-   "title": "«Hüttenzauber» unter Beschuss – Personal kritisiert Arbeitsbedingungen im Restaurant Dählhölzli",
-   "source": "Srf",
-   "link": "https://www.srf.ch/news/schweiz/huettenzauber-unter-beschuss-personal-kritisiert-arbeitsbedingungen-im-restaurant-daehlhoelzli",
-   "published": "2026-12-17T07:16:34Z",
-   "country": "switzerland",
-   "category": "politics",
-   "language": "german"
-  },
-  {
-   "id": "ab7ef06fca5be15a85f77b2af77de96a",
-   "title": "Epstein-Files – Warum Trumps Veto gegen das Epstein-Gesetz politisch brisant ist",
-   "source": "Srf",
-   "link": "https://www.srf.ch/news/international/usa/epstein-files-warum-trumps-veto-gegen-das-epstein-gesetz-politisch-brisant-ist",
-   "published": "2026-12-17T06:57:11Z",
-   "country": "switzerland",
-   "category": "top",
    "language": "german"
   },
   {
@@ -3190,816 +4000,6 @@
    "source": "Corse Matin",
    "link": "https://www.corsematin.com/article/francemonde/78321680357384/le-parlement-sapprete-a-mettre-fin-au-devoir-conjugal",
    "published": "2026-12-16T23:22:47Z",
-   "country": "france",
-   "category": "top",
-   "language": "french"
-  },
-  {
-   "id": "2a881c3015244210e2827b1329d1ca9d",
-   "title": "Frankreich: Le Pen würde Wahlkampf auch mit Fußfessel machen",
-   "source": "Siegener Zeitung",
-   "link": "https://www.siegener-zeitung.de/politik/frankreich-le-pen-wuerde-wahlkampf-auch-mit-fussfessel-machen-OH7JNG5TNNEJTARDPF4MDQGTCM.html",
-   "published": "2026-12-16T23:22:46Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "6acbbb54429bda889dd08f577fa7046e",
-   "title": "Frankreich: Le Pen würde Wahlkampf auch mit Fußfessel machen",
-   "source": "Rnd - Aktuelle Nachrichten",
-   "link": "https://www.rnd.de/politik/frankreich-le-pen-wuerde-wahlkampf-auch-mit-fussfessel-machen-OH7JNG5TNNEJTARDPF4MDQGTCM.html",
-   "published": "2026-12-16T23:22:46Z",
-   "country": "germany",
-   "category": "politics",
-   "language": "german"
-  },
-  {
-   "id": "fe30041208a468dba79f77cbad8029f6",
-   "title": "Frankreich: Le Pen würde Wahlkampf auch mit Fußfessel machen",
-   "source": "Cellesche Zeitung",
-   "link": "https://www.cz.de/politik/frankreich-le-pen-wuerde-wahlkampf-auch-mit-fussfessel-machen-OH7JNG5TNNEJTARDPF4MDQGTCM.html",
-   "published": "2026-12-16T23:22:46Z",
-   "country": "germany",
-   "category": "politics",
-   "language": "german"
-  },
-  {
-   "id": "05b217b8ece6b840339b2d8375f420e4",
-   "title": "Frankreich: Le Pen würde Wahlkampf auch mit Fußfessel machen",
-   "source": "Dresdner Neueste Nachrichten",
-   "link": "https://www.dnn.de/politik/frankreich-le-pen-wuerde-wahlkampf-auch-mit-fussfessel-machen-OH7JNG5TNNEJTARDPF4MDQGTCM.html",
-   "published": "2026-12-16T23:22:46Z",
-   "country": "germany",
-   "category": "politics",
-   "language": "german"
-  },
-  {
-   "id": "7246c46bbb41d104980d45b9ca9a4024",
-   "title": "Frankreich: Le Pen würde Wahlkampf auch mit Fußfessel machen",
-   "source": "Oberhessische Presse",
-   "link": "https://www.op-marburg.de/politik/frankreich-le-pen-wuerde-wahlkampf-auch-mit-fussfessel-machen-OH7JNG5TNNEJTARDPF4MDQGTCM.html",
-   "published": "2026-12-16T23:22:46Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "fd72f94a83db8444cc0e1c899056aaf8",
-   "title": "Trump-pardoned Democrat Henry Cuellar to be censured over $600K in foreign payments to his wife",
-   "source": "Mail Online",
-   "link": "https://www.dailymail.com/news/us-politics/article-16375475/Trump-pardoned-Democrat-Henry-Cuellar-censured-600K-foreign-payments-wife.html",
-   "published": "2026-12-16T23:14:02Z",
-   "country": "united kingdom",
-   "category": "crime",
-   "language": "english"
-  },
-  {
-   "id": "8f701ae4a979702e0530732d70d256d4",
-   "title": "Pablo Hernandez de Cos als EZB-Chef bestätigt",
-   "source": "Blick",
-   "link": "https://www.blick.ch/wirtschaft/pablo-hernandez-de-cos-als-ezb-chef-bestaetigt/ymyr9hn",
-   "published": "2026-12-16T23:13:14Z",
-   "country": "switzerland",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "7a905d110ac0f09d421f2c0813cf6fb8",
-   "title": "RICHARD DANNATT: Refusing Harry armed protection flouts all the traditions of the British military and I fear the consequences",
-   "source": "Mail Online",
-   "link": "https://www.dailymail.com/opinion/uk/article-16375515/refusing-Harry-armed-protection-consequences.html",
-   "published": "2026-12-16T23:13:12Z",
-   "country": "united kingdom",
-   "category": "top",
-   "language": "english"
-  },
-  {
-   "id": "9bc4ebb523319e63028fca40d700da50",
-   "title": "Ukraine and Moldova inch toward opening all EU negotiation clusters",
-   "source": "Euronews",
-   "link": "https://www.euronews.com/2026/12/17/ukraine-and-moldova-inch-toward-opening-all-eu-negotiation-clusters",
-   "published": "2026-12-16T23:12:01Z",
-   "country": "hungary",
-   "category": "top",
-   "language": "english"
-  },
-  {
-   "id": "332824c6f04d408d134fdaa8d0484758",
-   "title": "Vitraux de Notre-Dame : pourquoi Stéphane Bern s'est opposé à Emmanuel Macron",
-   "source": "Planet",
-   "link": "https://www.planet.fr/vitraux-de-notre-dame-pourquoi-stephane-bern-sest-oppose-a-emmanuel-macron.3000926.817021.html",
-   "published": "2026-12-16T23:10:46Z",
-   "country": "france",
-   "category": "top",
-   "language": "french"
-  },
-  {
-   "id": "3b71650357cc7aa9db43965370a6be1b",
-   "title": "Stabbed teen 'lucky he didn't die and budget deal reached",
-   "source": "The Bbc",
-   "link": "https://www.bbc.co.uk/news/articles/c90k66j5vppyo",
-   "published": "2026-12-16T23:05:14Z",
-   "country": "united kingdom",
-   "category": "crime",
-   "language": "english"
-  },
-  {
-   "id": "2ec872b21eede17cba2a3454d164bbae",
-   "title": "Pour Mathieu Bock-Côté, « l’immigration massive est une arme politique » du Canada contre l’indépendance du Québec",
-   "source": "Fdesouche",
-   "link": "https://www.fdesouche.com/2026/12/17/mathieu-bock-cote-immigration-independance-quebec-canada/",
-   "published": "2026-12-16T23:04:00Z",
-   "country": "france",
-   "category": "top",
-   "language": "french"
-  },
-  {
-   "id": "6f1f4fa0cd53c19a20c47f139803af65",
-   "title": "Advent, Advent: Leise rieselt der Schnee – oder doch noch nicht?",
-   "source": "Pocketpc.ch",
-   "link": "https://www.pocketpc.ch/magazin/adventskalender/advent-advent-leise-rieselt-der-schnee-oder-doch-noch-nicht-108141/",
-   "published": "2026-12-16T23:03:33Z",
-   "country": "switzerland",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "67b10890c9e28584734394702f1d7ca4",
-   "title": "«Ich ging einmal pro Woche ins Wellness»",
-   "source": "Blick",
-   "link": "https://www.blick.ch/schweiz/zentralschweiz/luzern/ex-haeftling-dennis-c-37-kritisiert-kuschel-behandlung-im-knast/myb1qff",
-   "published": "2026-12-16T23:00:22Z",
-   "country": "switzerland",
-   "category": "crime",
-   "language": "german"
-  },
-  {
-   "id": "b033977f51230192033dd6fb3ec95814",
-   "title": "[Anzeige] Ein neuer Name. Vertraute Beratung. Gemeinsame Zukunft.",
-   "source": "Meinbezirk",
-   "link": "https://www.meinbezirk.at/grieskirchen-eferding/c-wirtschaft/ein-neuer-name-vertraute-beratung-gemeinsame-zukunft_a9069443",
-   "published": "2026-12-16T23:00:09Z",
-   "country": "austria",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "dda50f5187c823242180544bee4b7940",
-   "title": "LIVE-TICKER - Krieg in der Ukraine: Selenski bezichtigt Trump der Parteinahme für Russland +++ Mehrere Tote nach russischem Angriff in Charkiw",
-   "source": "Nzz",
-   "link": "https://www.nzz.ch/international/krieg-in-der-ukraine-selenski-bezichtigt-trump-der-parteinahme-fuer-russland-mehrere-tote-nach-russischem-angriff-in-charkiw-ld.10021245",
-   "published": "2026-12-16T22:46:43Z",
-   "country": "switzerland",
-   "category": "crime",
-   "language": "german"
-  },
-  {
-   "id": "6bc4c31b930e0e4483212df2d89cb85d",
-   "title": "Hohe Inflation: EZB vor dritter Zinserhöhung 2026",
-   "source": "News.at",
-   "link": "https://www.news.at/wirtschaft/hohe-inflation-ezb-vor-dritter-zinserhohung",
-   "published": "2026-12-16T22:26:08Z",
-   "country": "austria",
-   "category": "business",
-   "language": "german"
-  },
-  {
-   "id": "de031cbd48382a40f720e759c321a594",
-   "title": "EU-Gipfel in Brüssel: EU vertagt Haushaltsgespräche – weil Pedro Sánchez nicht zustimmen kann",
-   "source": "Derbund",
-   "link": "https://www.derbund.ch/eu-gipfel-in-bruessel-selenski-reist-nach-g20-an-537431425230",
-   "published": "2026-12-16T22:23:34Z",
-   "country": "switzerland",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "30b16bc72a37939208948c2a0e35507a",
-   "title": "Polarwirbel-Knall bringt Winter-Wende",
-   "source": "Oe24",
-   "link": "https://www.oe24.at/a/polarwirbel-knall-bringt-winter-wende-900142548",
-   "published": "2026-12-16T22:14:32Z",
-   "country": "austria",
-   "category": "business",
-   "language": "german"
-  },
-  {
-   "id": "2f6a940547dd3eb0569ab4fc5ba7e76a",
-   "title": "NGO: Israel genehmigt Bau von Tausenden Wohnungen im Westjordanland",
-   "source": "Der Standard",
-   "link": "https://www.derstandard.at/story/3000000354662/ngo-israel-genehmigt-bau-von-tausenden-wohnungen-im-westjordanland",
-   "published": "2026-12-16T22:10:58Z",
-   "country": "austria",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "30b870d09357e591e322ec7412c26dd6",
-   "title": "Wiener Gemeinderat beschloss Budget für 2027",
-   "source": "Salzburger Nachrichten",
-   "link": "https://www.sn.at/politik/innenpolitik/wiener-gemeinderat-beschloss-budget-fuer-2027-art-689661",
-   "published": "2026-12-16T21:51:00Z",
-   "country": "austria",
-   "category": "politics",
-   "language": "german"
-  },
-  {
-   "id": "d365e6c6012f34b1aac1097e0aa0532e",
-   "title": "Uno-Sicherheitsrat uneinig über Guterres-Nachfolge",
-   "source": "Der Standard",
-   "link": "https://www.derstandard.at/story/3000000354661/uno-sicherheitsrat-uneinig-252ber-guterres-nachfolge",
-   "published": "2026-12-16T21:33:42Z",
-   "country": "austria",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "a087ce8896727ce253c37c2584d7c958",
-   "title": "Capgemini-Aktie: EU-Aufsicht stuft Konzern als kritisch ein",
-   "source": "Ad-hoc-news",
-   "link": "https://www.ad-hoc-news.de/boerse/news/corporate-news/capgemini-aktie-eu-aufsicht-stuft-konzern-als-kritisch-ein/70678672",
-   "published": "2026-12-16T13:25:00Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "8436f2a42c52ce8d751dbc2f9ed906da",
-   "title": "E.ON-Aktie: Westenergie besiegelt Stromnetz-Partnerschaft in Rees",
-   "source": "Ad-hoc-news",
-   "link": "https://www.ad-hoc-news.de/boerse/news/corporate-news/e-on-aktie-westenergie-besiegelt-stromnetz-partnerschaft-in-rees/70678671",
-   "published": "2026-12-16T13:25:00Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "2b7bd707635b0d9e73b07a3555ebcb27",
-   "title": "Haarlose Nagetiere mit Extra-Talent: Nacktmulle atmen durch die Haut",
-   "source": "Kreiszeitung",
-   "link": "https://www.kreiszeitung.de/wissen/nacktmull-warum-die-nagetiere-auch-ueber-die-haut-atmen-koennen-zr-94641982.html",
-   "published": "2026-12-16T13:25:00Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "3958aa2d0b5635faeb4698d1f4d0067c",
-   "title": "Haarlose Nagetiere mit Extra-Talent: Nacktmulle atmen durch die Haut",
-   "source": "Mannheim24",
-   "link": "https://www.mannheim24.de/welt/nacktmull-warum-die-nagetiere-auch-ueber-die-haut-atmen-koennen-zr-94641982.html",
-   "published": "2026-12-16T13:25:00Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "d25adebd69b3d79365b54d57da9ecbc1",
-   "title": "Wie das Land die Hilfe bei häuslicher Gewalt ausbauen will",
-   "source": "Rheinpfalz",
-   "link": "https://www.rheinpfalz.de/startseite_artikel,-wie-das-land-die-hilfe-bei-h%C3%A4uslicher-gewalt-ausbauen-will-_arid,5958935.html",
-   "published": "2026-12-16T13:25:00Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "df2de3ff345c21da315a2b649132bea5",
-   "title": "Wie das Land die Hilfe bei häuslicher Gewalt ausbauen will",
-   "source": "Reutlinger General-anzeiger",
-   "link": "https://www.gea.de/land_artikel,-wie-das-land-die-hilfe-bei-h%C3%A4uslicher-gewalt-ausbauen-will-_arid,7179350.html",
-   "published": "2026-12-16T13:25:00Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "edef1d4a81dfa4be15cf6d4d7134ec09",
-   "title": "Mink Ventures Corporation Expands Its Warren Critical Minerals Project to 42km²",
-   "source": "Globe Newswire",
-   "link": "https://www.globenewswire.com/news-release/2026/12/16/3422562/0/en/mink-ventures-corporation-expands-its-warren-critical-minerals-project-to-42km.html",
-   "published": "2026-12-16T13:25:00Z",
-   "country": "united states of america",
-   "category": "business",
-   "language": "english"
-  },
-  {
-   "id": "5a16c1ac691592503805332c1f38bbf8",
-   "title": "Thank British supermarket competition over Christmas dinner",
-   "source": "The Times",
-   "link": "https://www.thetimes.com/business/companies-markets/article/british-supermarket-competition-christmas-kjwzsp322",
-   "published": "2026-12-16T13:25:00Z",
-   "country": "united kingdom",
-   "category": "lifestyle",
-   "language": "english"
-  },
-  {
-   "id": "271e26e487aac37a48e4f8f99c51e610",
-   "title": "Couple re-open popular Colwyn Bay pub following six-figure makeover",
-   "source": "Northwalespioneer Co Uk",
-   "link": "https://www.northwalespioneer.co.uk/news/26823668.couple-re-open-popular-colwyn-bay-pub-following-makeover/",
-   "published": "2026-12-16T13:25:00Z",
-   "country": "united kingdom",
-   "category": "top",
-   "language": "english"
-  },
-  {
-   "id": "ae07cb86760711c8d9a10d2bd77acab4",
-   "title": "Canada backs engineering for Algoma mill expansion",
-   "source": "Industrial News",
-   "link": "https://industrialnews.co.uk/canada-backs-engineering-for-algoma-mill-expansion/",
-   "published": "2026-12-16T13:25:00Z",
-   "country": "united kingdom",
-   "category": "top",
-   "language": "english"
-  },
-  {
-   "id": "672d3102e3f4da72d77390e07d12627f",
-   "title": "Blue Badge holders urged to make important check before Christmas",
-   "source": "Express",
-   "link": "https://www.express.co.uk/news/uk/2274691/blue-badge-holders-renew-driving",
-   "published": "2026-12-16T13:25:00Z",
-   "country": "united kingdom",
-   "category": "crime",
-   "language": "english"
-  },
-  {
-   "id": "105b5078fa050f5c05c8db5ece4349ae",
-   "title": "The Law Won",
-   "source": "Audacy",
-   "link": "https://www.audacy.com/podcasts/a69b5832cd04b4d35600868534268227/episodes/the_law_won-9215459",
-   "published": "2026-12-16T13:24:56Z",
-   "country": "united states of america",
-   "category": "top",
-   "language": "english"
-  },
-  {
-   "id": "28f1876b661c38c7abf755167ef1f24f",
-   "title": "Meta Made $200B From Apps People Regret Using. Is That a Risk to Its Business?",
-   "source": "Benzinga",
-   "link": "https://www.benzinga.com/news/social-media/26/12/64199316/meta-advertising-regret",
-   "published": "2026-12-16T13:24:55Z",
-   "country": "united states of america",
-   "category": "top",
-   "language": "english"
-  },
-  {
-   "id": "6c1e7cfbe6bbd3def251bf158512db9a",
-   "title": "Fed’s Median 2027 Rate Forecast Rose to 4.625%, Nine Saw Two Hikes",
-   "source": "Econotimes",
-   "link": "https://econotimes.com/Fed-s-Median-2027-Rate-Forecast-Rose-to-4-625-Nine-Saw-Two-Hikes-1787344",
-   "published": "2026-12-16T13:24:52Z",
-   "country": "india",
-   "category": "business",
-   "language": "english"
-  },
-  {
-   "id": "51e23559b2809f0a450c8953bca57a8e",
-   "title": "Former Springfield officer faces harassment hearing",
-   "source": "Wwlp News",
-   "link": "https://www.wwlp.com/news/crime/former-springfield-officer-faces-harassment-hearing/",
-   "published": "2026-12-16T13:24:50Z",
-   "country": "united states of america",
-   "category": "crime",
-   "language": "english"
-  },
-  {
-   "id": "8e932f3ca2b4daad4b30d4ec37ea9132",
-   "title": "Wie das Land die Hilfe bei häuslicher Gewalt ausbauen will",
-   "source": "Badische Neueste Nachrichten",
-   "link": "https://bnn.de/nachrichten/baden-wuerttemberg/wie-das-land-die-hilfe-bei-haeuslicher-gewalt-ausbauen-will",
-   "published": "2026-12-16T13:24:47Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "dbb4f3e76ee16d489ece066192bd8bdd",
-   "title": "Glow Holdings buys mining software for $100K cash and 10M shares",
-   "source": "Investing Us",
-   "link": "https://www.investing.com/news/company-news/glow-holdings-buys-mining-software-for-100k-cash-and-10m-shares-93CH-5090056",
-   "published": "2026-12-16T13:24:37Z",
-   "country": "united states of america",
-   "category": "top",
-   "language": "english"
-  },
-  {
-   "id": "753e7460990550c15ffa1ae120ced502",
-   "title": "Peaches Coffee Is Brewing a Second Austin Shop on East 12th Street",
-   "source": "Hoodline",
-   "link": "https://hoodline.com/2026/12/peaches-coffee-is-brewing-a-second-austin-shop-on-east-12th-street/",
-   "published": "2026-12-16T13:24:32Z",
-   "country": "united states of america",
-   "category": "top",
-   "language": "english"
-  },
-  {
-   "id": "315fc5ec9efe5e89c2ae86cd19f659c2",
-   "title": "Falco Resources names new CEO, directors after annual meeting",
-   "source": "Investing Us",
-   "link": "https://www.investing.com/news/company-news/falco-resources-names-new-ceo-directors-after-annual-meeting-93CH-5090053",
-   "published": "2026-12-16T13:24:32Z",
-   "country": "united states of america",
-   "category": "top",
-   "language": "english"
-  },
-  {
-   "id": "25ee3eefa6618301be2b4ea64b10e08d",
-   "title": "Nach G20-Gipfel in Miami: Kritik an Abschlusserklärung",
-   "source": "Tagesschau",
-   "link": "https://www.tagesschau.de/video/video-1702284.html",
-   "published": "2026-12-16T13:24:29Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "9380a41c3465ed22d8e72daeab5ddc77",
-   "title": "Seven Little Wonders children's consignment boutique turns old clothes, toys into cash",
-   "source": "Communityimpact",
-   "link": "https://communityimpact.com/tomball-magnolia/business/seven-little-wonders-children-s-consignment-boutique-turns-old-clothes-toys-into-cash/",
-   "published": "2026-12-16T13:24:27Z",
-   "country": "united states of america",
-   "category": "business",
-   "language": "english"
-  },
-  {
-   "id": "468b2258c31f8679f110e185265ac778",
-   "title": "Why strongmen are so weak abroad",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/b8e5a35f-b590-455f-b623-422c037384d9?syn-25a6b1a6=1",
-   "published": "2026-12-16T13:24:24Z",
-   "country": "united kingdom",
-   "category": "politics",
-   "language": "english"
-  },
-  {
-   "id": "a490721c9dfd9523697b9f7dfcd96ae1",
-   "title": "Cdiscount piraté : fuite de données chez le géant du commerce en ligne français, ce que vous devez vérifier",
-   "source": "Planet",
-   "link": "https://www.planet.fr/cdiscount-pirate-fuite-de-donnees-chez-le-geant-du-commerce-en-ligne-francais-ce-que-vous-devez-verifier.3000918.817023.html",
-   "published": "2026-12-16T13:24:17Z",
-   "country": "france",
-   "category": "top",
-   "language": "french"
-  },
-  {
-   "id": "2d4a7d83812602e9fa0a52437f1cfc7b",
-   "title": "Bayer-Aktie: Kooperation mit Ribo stärkt Herz-Kreislauf-Pipeline",
-   "source": "Ad-hoc-news",
-   "link": "https://www.ad-hoc-news.de/boerse/news/corporate-news/bayer-aktie-kooperation-mit-ribo-staerkt-herz-kreislauf-pipeline/70678670",
-   "published": "2026-12-16T13:24:15Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "f2939dcac6280cf203a4b2f586168550",
-   "title": "NRW-Landtag verabschiedet Rekordhaushalt für 2027",
-   "source": "Ruhrnachrichten De",
-   "link": "https://www.ruhrnachrichten.de/dpa-infoline-zvr/nrw-landtag-verabschiedet-rekordhaushalt-fuer-2027-w1287926-2002340488/",
-   "published": "2026-12-16T13:24:00Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "e16c277fc16e01020d736b0cf6c9ab15",
-   "title": "Emissionsarme Energie: Niederlande planen zwei neue Atomkraftwerke, während Deutschland ausgestiegen ist",
-   "source": "Rp Online",
-   "link": "https://rp-online.de/panorama/niederlande/niederlande-planen-zwei-neue-atomkraftwerke_aid-160005755",
-   "published": "2026-12-16T13:24:00Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "283bbe624220b2baf5b17f9d5e094acc",
-   "title": "NRW-Landtag verabschiedet Rekordhaushalt für 2027",
-   "source": "Hellweger Anzeiger",
-   "link": "https://www.hellwegeranzeiger.de/dpa-infoline-zvr/nrw-landtag-verabschiedet-rekordhaushalt-fuer-2027-w1287926-1001847241/",
-   "published": "2026-12-16T13:24:00Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "0cf8f115ee85933c5d6a9c0458bd9e24",
-   "title": "NRW-Landtag verabschiedet Rekordhaushalt für 2027",
-   "source": "Recklinghäuser Zeitung",
-   "link": "https://www.recklinghaeuser-zeitung.de/dpa-infoline-zvr/nrw-landtag-verabschiedet-rekordhaushalt-fuer-2027-w1287926-6001482052/",
-   "published": "2026-12-16T13:24:00Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "cdd5ce1772a96e8b2b280ff3d896ff91",
-   "title": "Abfüllung: Erste zigtausend Bayreuther Hell verlassen neue Brauerei",
-   "source": "Nordbayerischer Kurier",
-   "link": "https://www.kurier.de/inhalt.abfuellung-erste-zigtausend-bayreuther-hell-verlassen-neue-brauerei.f0035767-0683-4475-bfb0-fabd692f2319.html",
-   "published": "2026-12-16T13:24:00Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "1265ced539afde89df9c5be78400876a",
-   "title": "Polit-Talk im ZDF: „Maybrit illner“ – das sind die Gäste und Themen am 17. Dezember",
-   "source": "Saarbruecker Zeitung",
-   "link": "https://www.saarbruecker-zeitung.de/nachrichten/panorama/fernsehen/maybrit-illner-zdf-am-17-dezember-sind-das-die-gaeste-und-themen_aid-156273013",
-   "published": "2026-12-16T13:24:00Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "cc4d0650728148ef7335c6e79cf27bd2",
-   "title": "Stellantis va réduire la production dans neuf usines en Amérique du Nord début 2027",
-   "source": "Motor1",
-   "link": "https://fr.motor1.com/news/818850/stellantis-va-reduite-production-neuf-usines-amerique-du-nord-debut-2027/",
-   "published": "2026-12-16T13:24:00Z",
-   "country": "netherland",
-   "category": "top",
-   "language": "french"
-  },
-  {
-   "id": "269fc7ab0924694dcf39629b50d3aa00",
-   "title": "Chambéry. Pour les fêtes, les Halles couvertes municipales et le marché de plein vent proposent des ouvertures supplémentaires",
-   "source": "Le Dauphine",
-   "link": "https://www.ledauphine.com/culture-loisirs/2026/12/16/pour-les-fetes-les-halles-couvertes-municipales-et-le-marche-de-plein-vent-proposent-des-ouvertures-supplementaires",
-   "published": "2026-12-16T13:24:00Z",
-   "country": "france",
-   "category": "business",
-   "language": "french"
-  },
-  {
-   "id": "0bae88dbd0c07428b13c5f4b8a2e5136",
-   "title": "Connellsville Council Rejects ICE Deal, Mayor Breaks Tie on $100K Offer",
-   "source": "Hoodline",
-   "link": "https://hoodline.com/2026/12/connellsville-council-rejects-ice-deal-mayor-breaks-tie-on-100k-offer/",
-   "published": "2026-12-16T13:23:55Z",
-   "country": "united states of america",
-   "category": "top",
-   "language": "english"
-  },
-  {
-   "id": "7410fc8af109c3ab5b65cc6c7678b848",
-   "title": "Poll: Restoring Obamacare Subsidies Could Help GOP",
-   "source": "Newsmax.com",
-   "link": "https://www.newsmax.com/newsfront/fabrizio-poll-obamacare/2026/12/16/id/1279713",
-   "published": "2026-12-16T13:23:54Z",
-   "country": "united states of america",
-   "category": "politics",
-   "language": "english"
-  },
-  {
-   "id": "512f8ba751b107829b2ba8e409096842",
-   "title": "Rep Nancy Mace takes aim at trans House Dem during farewell speech: ‘McBride is a man'",
-   "source": "Fox News",
-   "link": "https://www.foxnews.com/politics/rep-nancy-mace-takes-aim-trans-house-dem-during-farewell-speech-mcbride-is-man",
-   "published": "2026-12-16T13:23:51Z",
-   "country": "united states of america",
-   "category": "top",
-   "language": "english"
-  },
-  {
-   "id": "3b46ef97f510cf79a920ebef65f876d9",
-   "title": "Rep Nancy Mace takes aim at trans House Dem during farewell speech: ‘McBride is a man' - Fox News",
-   "source": "Google News",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeEFybExVRlJlSEV2Sm1tVzRJWmlRWjZVU2dnQjhPeTR3U0ZjWkpBMXJ3ZmY4dXc3bFV4QzhxRjd0d3VraWdhc2kwbm1UTDU3Rng1dFZ4SW1tSFY5QjZrc2poVTFtRWdJWTY5eVhWTVhMbHg2elNZWEZjdE1JNU1IN0F1T3lDbkJKTU95QjhsMHR1cGFSbnlYZ1drREJxQklLVzc2QUdIdHVCRktIZ2Jac9IBtgFBVV95cUxQRHNNSXlMSEVuRXRwTWJuNEhoQ01LemdRR19FeTRmaE1Xb3RvRktOLWZ3dHpKTFNqRjdJbjl6akxlRkVXY19Ld0NIeThmdlJHbDZxSFU5ZURURHlwQkhYaFoyTWF3QzBVWEc4ODltc3l6V1hsTWI1Ymx4cVphTHFtTUU3U1lZRnRIT0ZfWUVMOGR1VW1MczllOUhDY1ozOXY2bHg0UjZQVzJuaTdtUDN1QVFJZ1ljZw?oc=5",
-   "published": "2026-12-16T13:23:51Z",
-   "country": "united states of america",
-   "category": "top",
-   "language": "english"
-  },
-  {
-   "id": "d0c3b77be99995f1bf88d87ad4c746f8",
-   "title": "Sister of woman who took own life says Government failing on mental health care",
-   "source": "Belfast Telegraph",
-   "link": "https://www.belfasttelegraph.co.uk/news/republic-of-ireland/sister-of-woman-who-took-own-life-says-government-failing-on-mental-health-care/a/166257359.html",
-   "published": "2026-12-16T13:23:48Z",
-   "country": "united kingdom",
-   "category": "politics",
-   "language": "english"
-  },
-  {
-   "id": "bcd2cefc24f8b8bf164b74d08f957263",
-   "title": "Inverclyde businesses urged to apply for staff training grants up to £2,000",
-   "source": "Greenocktelegraph Co Uk",
-   "link": "https://www.greenocktelegraph.co.uk/news/26823719.businesses-urged-apply-2-000-training-grants/",
-   "published": "2026-12-16T13:23:44Z",
-   "country": "united kingdom",
-   "category": "top",
-   "language": "english"
-  },
-  {
-   "id": "6406ca54f520316082bbbfa6d7033c4e",
-   "title": "Lage der Minderheiten in der Türkei: Mord an armenischem Journalisten – Gutachten stellt Einzeltat in Frage",
-   "source": "Stuttgarter Zeitung",
-   "link": "https://www.stuttgarter-zeitung.de/politik/lage-der-minderheiten-in-der-tuerkei-mord-an-armenischem-journalisten-gutachten-stellt-einzeltat-in-frage-79865393.html",
-   "published": "2026-12-16T13:23:31Z",
-   "country": "germany",
-   "category": "crime",
-   "language": "german"
-  },
-  {
-   "id": "a64f867aa0cb1a709fa737a1c1b40978",
-   "title": "Lage der Minderheiten in der Türkei: Mord an armenischem Journalisten – Gutachten stellt Einzeltat in Frage",
-   "source": "Swp",
-   "link": "https://www.swp.de/politik/lage-der-minderheiten-in-der-tuerkei-mord-an-armenischem-journalisten-gutachten-stellt-einzeltat-in-frage-79865393.html",
-   "published": "2026-12-16T13:23:31Z",
-   "country": "germany",
-   "category": "crime",
-   "language": "german"
-  },
-  {
-   "id": "42696d549fa3d384719344b61ce1af96",
-   "title": "Lage der Minderheiten in der Türkei: Mord an armenischem Journalisten – Gutachten stellt Einzeltat in Frage",
-   "source": "Moz",
-   "link": "https://www.moz.de/nachrichten/politik/lage-der-minderheiten-in-der-tuerkei-mord-an-armenischem-journalisten-gutachten-stellt-einzeltat-in-frage-79865393.html",
-   "published": "2026-12-16T13:23:31Z",
-   "country": "germany",
-   "category": "crime",
-   "language": "german"
-  },
-  {
-   "id": "9177ec59b8c5d68c59a30cd603581db6",
-   "title": "Lage der Minderheiten in der Türkei: Mord an armenischem Journalisten – Gutachten stellt Einzeltat in Frage",
-   "source": "Stuttgarter Nachrichten",
-   "link": "https://www.stuttgarter-nachrichten.de/politik/lage-der-minderheiten-in-der-tuerkei-mord-an-armenischem-journalisten-gutachten-stellt-einzeltat-in-frage-79865393.html",
-   "published": "2026-12-16T13:23:31Z",
-   "country": "germany",
-   "category": "crime",
-   "language": "german"
-  },
-  {
-   "id": "c0a1e3b58bfd913e7ccbd1069cfda3f2",
-   "title": "Lage der Minderheiten in der Türkei: Mord an armenischem Journalisten – Gutachten stellt Einzeltat in Frage",
-   "source": "Schwarzwälder Bote",
-   "link": "https://www.schwarzwaelder-bote.de/politik/lage-der-minderheiten-in-der-tuerkei-mord-an-armenischem-journalisten-gutachten-stellt-einzeltat-in-frage-79865393.html",
-   "published": "2026-12-16T13:23:31Z",
-   "country": "germany",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "f2f77e0d03f9b737e054a9bbe77128d4",
-   "title": "Poundland Rescue Deal With Lancashire Businessman Remains Uncertain",
-   "source": "Econotimes",
-   "link": "https://econotimes.com/Poundland-Rescue-Deal-With-Lancashire-Businessman-Remains-Uncertain-1787343",
-   "published": "2026-12-16T13:23:31Z",
-   "country": "india",
-   "category": "business",
-   "language": "english"
-  },
-  {
-   "id": "8295148d8a53a5a944854212094d2c5d",
-   "title": "RBC Lifted Its Allianz Target, But Kept PIMCO In Check",
-   "source": "Finimize",
-   "link": "https://finimize.com/content/rbc-lifted-its-allianz-target-but-kept-pimco-in-check",
-   "published": "2026-12-16T13:23:25Z",
-   "country": "united kingdom",
-   "category": "technology",
-   "language": "english"
-  },
-  {
-   "id": "4ee85190142665d7453deaa8776a0b4a",
-   "title": "‘Death to Arabs’ protests spread through Jerusalem",
-   "source": "The Telegraph",
-   "link": "https://www.telegraph.co.uk/world-news/2026/12/16/death-to-arabs-protests-spread-through-jerusalem/",
-   "published": "2026-12-16T13:23:16Z",
-   "country": "united kingdom",
-   "category": "politics",
-   "language": "english"
-  },
-  {
-   "id": "c908783b321c9c849dcbb3319dbb58f0",
-   "title": "'He's Got a Whole Closet Full of Those Hats': Director Alex Gibney Mocks Elon Musk's 'Not MAGA' Claim",
-   "source": "International Business Times",
-   "link": "https://www.ibtimes.co.uk/alex-gibney-mocks-elon-musk-not-maga-claim-1839161",
-   "published": "2026-12-16T13:23:14Z",
-   "country": "united kingdom",
-   "category": "top",
-   "language": "english"
-  },
-  {
-   "id": "4bb583fd64e586dee73f64dbd137ba29",
-   "title": "Man dies in Kilmarnock hit-and-run as two arrested after allegedly fleeing scene",
-   "source": "The Scotsman",
-   "link": "https://www.scotsman.com/news/crime/man-dies-in-kilmarnock-hit-and-run-as-two-arrested-9510092",
-   "published": "2026-12-16T13:23:11Z",
-   "country": "united kingdom",
-   "category": "politics",
-   "language": "english"
-  },
-  {
-   "id": "9cf771deac7d236de8382f43bae5d619",
-   "title": "Donald Trump’s Lame-Duck World Order at the G-20 Summit",
-   "source": "Headtopics",
-   "link": "https://us.headtopics.com/news/donald-trump-s-lame-duck-world-order-at-the-g-20-summit-90793289",
-   "published": "2026-12-16T13:23:00Z",
-   "country": "united states of america",
-   "category": "top",
-   "language": "english"
-  },
-  {
-   "id": "d321e88db233c293fcb20a8827ea6b49",
-   "title": "The Messy Politics of Liang Jiecai’s Killing",
-   "source": "Headtopics",
-   "link": "https://us.headtopics.com/news/the-messy-politics-of-liang-jiecai-s-killing-90793285",
-   "published": "2026-12-16T13:23:00Z",
-   "country": "united states of america",
-   "category": "top",
-   "language": "english"
-  },
-  {
-   "id": "2e2b60474e3a0b838096119209d58d4d",
-   "title": "Braun says Beckwith is ‘missing the mark'",
-   "source": "Tribune Star",
-   "link": "https://www.tribstar.com/news/local_news/braun-says-beckwith-is-missing-the-mark/article_b63b7da7-0dc4-4629-9217-718ffbd104b2.html",
-   "published": "2026-12-16T13:23:00Z",
-   "country": "united states of america",
-   "category": "top",
-   "language": "english"
-  },
-  {
-   "id": "4c44fc500cd3dd0f496414c10270538e",
-   "title": "“Profiteering off children”: Private homes in Sheffield are charging council more than £10,000 a week per child",
-   "source": "The Star",
-   "link": "https://www.thestar.co.uk/news/politics/council/profiteering-off-children-private-homes-in-sheffield-are-charging-council-more-than-ps10000-a-week-per-child-9510358",
-   "published": "2026-12-16T13:22:57Z",
-   "country": "united kingdom",
-   "category": "politics",
-   "language": "english"
-  },
-  {
-   "id": "25bf3fa65ec6572263c03236f7b24bd1",
-   "title": "Staatsschulden in Osteuropa nehmen bedrohliche Ausmaße an",
-   "source": "Der Standard",
-   "link": "https://www.derstandard.at/story/3000000354534/staatsschulden-in-osteuropa-nehmen-bedrohliche-ausmasse-an",
-   "published": "2026-12-16T13:22:44Z",
-   "country": "austria",
-   "category": "business",
-   "language": "german"
-  },
-  {
-   "id": "00b705d13e56088f9a92532fdd5385ac",
-   "title": "Captain Kirk meets his match: William Shatner and Joe Rogan clash over USAID spending",
-   "source": "Bizpac Review",
-   "link": "https://www.bizpacreview.com/2026/12/16/captain-kirk-meets-his-match-william-shatner-and-joe-rogan-clash-over-usaid-spending-1671408/",
-   "published": "2026-12-16T13:22:38Z",
-   "country": "united states of america",
-   "category": "politics",
-   "language": "english"
-  },
-  {
-   "id": "096992914d206a7a3f8ac5e4eda62b8f",
-   "title": "HBM Healthcare verkauft Neurelis für rund 86 Mio. Dollar",
-   "source": "Finanz Und Wirtschaft",
-   "link": "https://www.fuw.ch/hbm-healthcare-verkauft-neurelis-fuer-rund-86-mio-dollar-327567234577",
-   "published": "2026-12-16T13:22:24Z",
-   "country": "switzerland",
-   "category": "top",
-   "language": "german"
-  },
-  {
-   "id": "3f9dee45ddd469153d4a148520d144e3",
-   "title": "G20 takeaways: AI anxiety, Putin's virtual return, Trump-branded diplomacy, rekindled Xi bromance",
-   "source": "Tnledger",
-   "link": "http://www.nashvilleledger.com/editorial/Article.aspx?id=211340",
-   "published": "2026-12-16T13:22:19Z",
-   "country": "united states of america",
-   "category": "tourism",
-   "language": "english"
-  },
-  {
-   "id": "bfa12f4e52474b54f30fbbb0e9e95e1b",
-   "title": "Ukraine-Russia prisoner exchange ends in Belarus overseen by US envoys",
-   "source": "Euronews",
-   "link": "https://www.euronews.com/2026/12/16/ukraine-russia-prisoner-exchange-ends-in-belarus-overseen-by-us-envoys",
-   "published": "2026-12-16T13:22:07Z",
-   "country": "malta",
-   "category": "crime",
-   "language": "english"
-  },
-  {
-   "id": "ac379727c67c9bc78d3b381646e620e6",
-   "title": "Mort de Gérard Filoche : voici où et quand se tiendront les obsèques de l'homme politique à Paris",
-   "source": "Actu.fr",
-   "link": "https://actu.fr/ile-de-france/paris_75056/mort-de-gerard-filoche-voici-ou-et-quand-se-tiendront-les-obseques-de-l-homme-politique-a-paris_65186045.html",
-   "published": "2026-12-16T13:22:01Z",
-   "country": "france",
-   "category": "top",
-   "language": "french"
-  },
-  {
-   "id": "784580a7ff98d982002ab4924bf9f859",
-   "title": "138bc023-e454-4a0d-9ade-41de0f97e8ad-form-instance",
-   "source": "Lyoncapitale Fr",
-   "link": "https://annonces-legales.lyoncapitale.fr/annonce/138bc023-e454-4a0d-9ade-41de0f97e8ad-form-instance",
-   "published": "2026-12-16T13:21:47Z",
    "country": "france",
    "category": "top",
    "language": "french"
